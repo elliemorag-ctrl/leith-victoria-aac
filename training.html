@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training — Leith Victoria AAC</title>
+<meta name="description" content="Four weekly boxing and fitness training sessions at Leith Victoria AAC in Edinburgh. All abilities welcome — Mon, Tue, Wed and Thur from 18:30.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .thero{padding:150px var(--pad) var(--section);display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:stretch;}
+  .thero__left{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s8);position:sticky;top:80px;align-self:start;}
+  .thero__anchor{display:inline-flex;align-items:center;gap:12px;color:var(--grey-2);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;}
+  .thero__right{display:flex;flex-direction:column;}
+  .coaches-intro{padding:0 var(--pad) var(--section);}
+  .join{padding:var(--section) var(--pad);display:grid;gap:clamp(40px,5vw,64px);}
+  .join__head{max-width:16ch;}
+  .form__footer{display:flex;align-items:center;gap:var(--s6);flex-wrap:wrap;}
+  .form__msg{font-size:13px;line-height:1.5;}
+  .form__msg--ok{color:#6dbf8b;}
+  .form__msg--err{color:#e07070;}
+  @media(max-width:820px){
+    .thero{grid-template-columns:1fr;gap:var(--s8);}
+    .thero__left{gap:var(--s7);position:static;}
+    .thero__anchor{display:none;}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-arrowup" viewBox="0 0 14 14"><path d="M11.95 2.05L2.05 11.95" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 2H12V11" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-target" viewBox="0 0 12 12"><line x1="6" y1="0" x2="6" y2="4" stroke="currentColor"/><line x1="6" y1="8" x2="6" y2="12" stroke="currentColor"/><line x1="12" y1="6" x2="8" y2="6" stroke="currentColor"/><line x1="4" y1="6" x2="0" y2="6" stroke="currentColor"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="head">
+  <a class="brand" href="index.html">Leith Victoria<span>Amateur Athletic Club</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="training.html" aria-current="page">Training</a>
+    <div class="nav__dd">
+      <a href="about.html" class="nav__dd-btn">About<svg class="ico ico--chev nav__dd-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+      <ul class="nav__dd-menu" role="list">
+        <li><a href="history.html">History</a></li>
+        <li><a href="title-winners.html">Title winners</a></li>
+        <li><a href="museum.html">Museum</a></li>
+      </ul>
+    </div>
+    <a href="find-us.html">Find us</a>
+  </nav>
+  <button class="nav__toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main>
+  <section class="thero" aria-label="Training sessions">
+    <div class="thero__left">
+      <h1 class="h2">
+        <span class="linemask"><span>Training</span></span>
+        <span class="linemask"><span><span class="serif">Sessions</span></span></span>
+      </h1>
+      <span class="thero__anchor" aria-hidden="true"><svg class="ico ico--target"><use href="#i-target"/></svg> Four sessions weekly &mdash; all abilities</span>
+    </div>
+    <div class="thero__right">
+      <a href="boxing-class.html" class="session-card" data-reveal style="--d:0s">
+        <div class="session-card__top"><span class="label">Mon 18:30</span><svg class="ico ico--up" aria-hidden="true"><use href="#i-arrowup"/></svg></div>
+        <h3 class="h4">Boxing <span class="serif">Class</span></h3>
+        <p class="session-card__copy"><span class="sig">On Mondays</span> we run training for those interested in sparring and developing their boxing technique at a higher level.</p>
+      </a><a href="fitness-training.html" class="session-card" data-reveal style="--d:.06s">
+        <div class="session-card__top"><span class="label">Tues 18:30</span><svg class="ico ico--up" aria-hidden="true"><use href="#i-arrowup"/></svg></div>
+        <h3 class="h4">Keep Fit <span class="serif">Class</span></h3>
+        <p class="session-card__copy"><span class="sig">On Tuesdays</span> we run keep-fit classes, perfect for anyone wanting to try boxing for the first time or work on general fitness. All ages and backgrounds welcome &mdash; a popular session with women and girls in particular.</p>
+      </a><a href="sparring.html" class="session-card" data-reveal style="--d:.12s">
+        <div class="session-card__top"><span class="label">Wed 18:30</span><svg class="ico ico--up" aria-hidden="true"><use href="#i-arrowup"/></svg></div>
+        <h3 class="h4">Sparring <span class="serif">Session</span></h3>
+        <p class="session-card__copy"><span class="sig">Wednesday evenings</span> are dedicated to sparring practice, helping boxers sharpen their skills in a controlled environment.</p>
+      </a><a href="fitness-training.html" class="session-card" data-reveal style="--d:.18s">
+        <div class="session-card__top"><span class="label">Thur 18:30</span><svg class="ico ico--up" aria-hidden="true"><use href="#i-arrowup"/></svg></div>
+        <h3 class="h4">Keep Fit <span class="serif">Class</span></h3>
+        <p class="session-card__copy"><span class="sig">Thursday sessions</span> focus on fitness and conditioning using boxing techniques &mdash; ideal for all levels looking to improve their health and stamina.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="coaches-intro">
+    <p class="lead" data-reveal><span class="sig">We have <span class="serif">four</span> coaches</span> who run our weekly training sessions, each with different backgrounds and experience in boxing.</p>
+  </section>
+
+  <section class="coaches" aria-label="Our coaches">
+    <article class="coach" data-reveal style="--d:0s">
+      <div class="coach__role">Keep Fit Coach<br>Registered until <b>31 July 2026</b></div>
+      <div class="coach__head"><h3 class="coach__name">Steven Cowan</h3><div class="coach__img"><img src="images/coach-stevie.png" alt="Steven Cowan, keep fit coach"></div></div>
+      <p class="coach__copy">Coach for the Keep Fit classes on Tuesdays and Thursdays.</p>
+    </article><article class="coach" data-reveal style="--d:.06s">
+      <div class="coach__role">Keep Fit Coach<br>Registered until <b>31 July 2026</b></div>
+      <div class="coach__head"><h3 class="coach__name">Barry</h3><div class="coach__img"><img src="images/coach-barry.png" alt="Barry, keep fit coach"></div></div>
+      <p class="coach__copy">Coach for the Keep Fit classes on Tuesdays and Thursdays.</p>
+    </article><article class="coach" data-reveal style="--d:.12s">
+      <div class="coach__role">Boxing Trainer<br>Registered until <b>31 July 2026</b></div>
+      <div class="coach__head"><h3 class="coach__name">Kai Brown</h3><div class="coach__img"><img src="images/coach-kai.png" alt="Kai Brown, boxing trainer"></div></div>
+      <p class="coach__copy">Coach for the Boxing and Sparring classes on Mondays and Wednesdays.</p>
+    </article><article class="coach" data-reveal style="--d:.18s">
+      <div class="coach__role">Boxing Trainer<br>Registered until <b>31 July 2026</b></div>
+      <div class="coach__head"><h3 class="coach__name">Andy</h3><div class="coach__img"><img src="images/coach-andy.png" alt="Andy, boxing trainer"></div></div>
+      <p class="coach__copy">Coach for the Boxing and Sparring classes on Mondays and Wednesdays.</p>
+    </article>
+  </section>
+
+  <section class="join" id="apply" aria-labelledby="join-h">
+    <div>
+      <h2 class="h4 join__head" id="join-h" data-reveal>Interested in <span class="serif">Training</span> with us?</h2>
+      <p data-reveal style="--d:.06s;margin-top:var(--s5);font-size:15px;color:var(--grey-1);line-height:1.6;max-width:52ch;"><span class="sig">Give us some details about your experience</span> below, and we&rsquo;ll be in touch to recommend the best class for you.</p>
+    </div>
+    <form class="form" id="join-form" data-reveal style="--d:.1s">
+      <input type="hidden" name="access_key" value="PENDING">
+      <input type="hidden" name="subject" value="Training enquiry — Leith Victoria AAC">
+      <input type="hidden" name="cc" value="aileen.f@live.com">
+      <input type="hidden" name="from_name" value="Leith Victoria AAC website">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="form__row">
+        <div class="field"><label for="fname">First name</label><input id="fname" name="First name" type="text" placeholder="John" autocomplete="given-name" required></div>
+        <div class="field"><label for="sname">Surname</label><input id="sname" name="Surname" type="text" placeholder="Smith" autocomplete="family-name" required></div>
+      </div>
+      <div class="field"><label for="email">Your email</label><input id="email" name="Email" type="email" placeholder="example@email.com" autocomplete="email" required></div>
+      <div class="field"><label for="phone">Phone number</label><input id="phone" name="Phone" type="tel" placeholder="+44" autocomplete="tel"></div>
+      <div class="field"><label for="ability">How would you describe your boxing ability?</label>
+        <select id="ability" name="Ability"><option value="" disabled selected>Please select</option><option>Complete beginner</option><option>Some experience</option><option>Trained before, returning</option><option>Competitive / experienced</option></select>
+      </div>
+      <div class="field"><label for="notes">Anything else we should know?</label><textarea id="notes" name="Notes" placeholder="E.g. are you already part of a gym or training regularly, have you competed in any events, etc."></textarea></div>
+      <div class="form__footer">
+        <button type="submit" id="join-submit" class="tlink" style="align-self:start;background:none;border:0;cursor:pointer">
+          <span class="roll"><span>Submit your form</span><span aria-hidden="true">Submit your form</span></span>
+          <svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+        <p class="form__msg" id="join-msg" aria-live="polite"></p>
+      </div>
+    </form>
+  </section>
+</main>
+<footer data-reveal>
+  <div class="foot__grid">
+    <div>
+      <a class="foot__brand" href="index.html">Leith Victoria <span class="serif">Amateur</span> Athletic Club</a>
+      <a class="tlink foot__cta" href="training.html"><span class="roll"><span>Train with us</span><span aria-hidden="true">Train with us</span></span><svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <nav class="foot__col" aria-label="Club"><a href="training.html">Training</a><a href="our-boxers.html">Current boxers</a><a href="find-us.html">Find us</a></nav>
+    <div class="foot__col-wrap">
+      <nav class="foot__col" aria-label="Heritage"><a href="history.html">History</a><a href="title-winners.html">Title winners</a><a href="museum.html">Museum</a></nav>
+      <address class="foot__addr">28 Academy St.<br>Edinburgh EH6 7EF</address>
+    </div>
+    <div class="foot__badge"><img src="images/badge-static.svg" alt="Leith Victoria AAC" width="110" height="110"></div>
+  </div>
+  <div class="foot__bar">
+    <span class="b1">Scotland&rsquo;s oldest boxing club since 1919</span>
+    <a class="b2" href="privacy-policy.html">Privacy policy</a>
+    <span class="b3">&copy; Leith Victoria AAC, all rights reserved</span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script>
+(function(){
+  var form = document.getElementById('join-form');
+  var btn  = document.getElementById('join-submit');
+  var msg  = document.getElementById('join-msg');
+  if (!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    btn.disabled = true;
+    msg.textContent = 'Sending…';
+    msg.className = 'form__msg';
+    var data = new FormData(form);
+    fetch('https://api.web3forms.com/submit', {method:'POST', body: data})
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        if (res.success) {
+          msg.textContent = 'Thanks — we’ll be in touch soon.';
+          msg.className = 'form__msg form__msg--ok';
+          form.reset();
+        } else {
+          throw new Error(res.message || 'Error');
+        }
+      })
+      .catch(function(){
+        msg.textContent = 'Something went wrong — please email us directly at douglas.lvaac@hotmail.co.uk';
+        msg.className = 'form__msg form__msg--err';
+      })
+      .finally(function(){ btn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>

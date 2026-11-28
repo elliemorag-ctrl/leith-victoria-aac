@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Us — Leith Victoria AAC</title>
+<meta name="description" content="Find Leith Victoria AAC at 28 Academy Street, Edinburgh EH6 7EF. Phone 07932 008 182. Training Monday to Thursday from 18:30.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .fhero{padding:clamp(140px,18vw,200px) var(--pad) var(--section);position:relative;}
+  .fhero .mark{position:absolute;right:var(--pad);top:clamp(140px,18vw,200px);}
+  .fhero h1{margin-top:var(--s5);}
+  .fbody{padding:0 var(--pad) var(--section);display:grid;grid-template-columns:3fr 7fr;gap:clamp(32px,4vw,64px);align-items:start;}
+  .fdetails{display:flex;flex-direction:column;gap:var(--s6);}
+  .fitem__label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);display:block;margin-bottom:var(--s3);}
+  .fitem p,.fitem address{font-size:15px;color:var(--grey-1);line-height:1.65;font-style:normal;}
+  .fitem a{color:var(--paper);}
+  .ftimes{font-size:15px;color:var(--grey-1);display:flex;flex-direction:column;gap:var(--s3);}
+  .ftime{display:grid;grid-template-columns:72px 1fr;gap:var(--s4);}
+  .ftime__day{color:var(--grey-2);font-weight:500;}
+  .fdetails .tlink{margin-top:var(--s2);font-size:13px;}
+  .fmap{aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line-soft);}
+  .fmap iframe{width:100%;height:100%;display:block;border:0;}
+  .fitem address{font-size:clamp(16px,1.5vw,20px);color:var(--paper);}
+  .fmap-link{display:inline-flex;align-items:center;gap:var(--s3);font-size:12px;font-weight:500;letter-spacing:.06em;color:var(--grey-2);margin-top:var(--s4);border-bottom:1px solid var(--line-soft);padding-bottom:2px;transition:color .2s;}
+  .fmap-link:hover{color:var(--grey-1);}
+  .fcta{padding:var(--section) var(--pad);border-top:1px solid var(--line-soft);display:flex;align-items:center;justify-content:space-between;gap:var(--s7);flex-wrap:wrap;color:inherit;text-decoration:none;cursor:pointer;}
+  .fcta__head{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);margin-bottom:var(--s4);}
+  .fcta__arrow{width:40px;height:40px;flex-shrink:0;color:var(--grey-1);transform:rotate(180deg);transition:color .25s,transform .25s;}
+  .fcta:hover .fcta__arrow{color:var(--paper);transform:rotate(180deg) translateX(-8px);}
+  .fcta .h3{transition:opacity .25s;}
+  .fcta:hover .h3{opacity:.7;}
+  @media(max-width:820px){.fbody{grid-template-columns:1fr;}.fmap{order:-1;}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-arrowup" viewBox="0 0 14 14"><path d="M11.95 2.05L2.05 11.95" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 2H12V11" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-target" viewBox="0 0 12 12"><line x1="6" y1="0" x2="6" y2="4" stroke="currentColor"/><line x1="6" y1="8" x2="6" y2="12" stroke="currentColor"/><line x1="12" y1="6" x2="8" y2="6" stroke="currentColor"/><line x1="4" y1="6" x2="0" y2="6" stroke="currentColor"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="head">
+  <a class="brand" href="index.html">Leith Victoria<span>Amateur Athletic Club</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="training.html">Training</a>
+    <div class="nav__dd">
+      <a href="about.html" class="nav__dd-btn">About<svg class="ico ico--chev nav__dd-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+      <ul class="nav__dd-menu" role="list">
+        <li><a href="history.html">History</a></li>
+        <li><a href="title-winners.html">Title winners</a></li>
+        <li><a href="museum.html">Museum</a></li>
+      </ul>
+    </div>
+    <a href="find-us.html" aria-current="page">Find us</a>
+  </nav>
+  <button class="nav__toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main>
+  <section class="fhero" aria-label="Find us">
+    <span class="mark" aria-hidden="true"><svg class="ico ico--target"><use href="#i-target"/></svg></span>
+    <span class="label">28 Academy St, Edinburgh</span>
+    <h1 class="h2" style="margin-top:var(--s5);">Find <span class="serif">Us</span></h1>
+  </section>
+
+  <section class="fbody" aria-label="Contact details and map">
+    <div class="fdetails" data-reveal>
+      <div class="fitem">
+        <span class="fitem__label">Address</span>
+        <address>28 Academy St<br>Edinburgh EH6 7EF</address>
+      </div>
+
+      <div class="fitem">
+        <span class="fitem__label">Phone</span>
+        <p><a href="tel:07932008182">07932 008 182</a></p>
+      </div>
+
+      <div class="fitem">
+        <span class="fitem__label">Email</span>
+        <p><a href="mailto:douglas.lvaac@hotmail.co.uk">douglas.lvaac@hotmail.co.uk</a></p>
+      </div>
+
+      <div class="fitem">
+        <span class="fitem__label">Instagram</span>
+        <a class="tlink" href="https://www.instagram.com/Leith_victoria.aac/" target="_blank" rel="noopener noreferrer">
+          <span class="roll"><span>@Leith_victoria.aac</span><span aria-hidden="true">@Leith_victoria.aac</span></span>
+          <svg class="ico ico--up" aria-hidden="true"><use href="#i-arrowup"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div data-reveal style="--d:.08s">
+      <div class="fmap">
+        <iframe
+          src="https://maps.google.com/maps?q=55.970744,-3.169536&t=&z=17&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          title="Map showing 28 Academy Street, Edinburgh EH6 7EF">
+        </iframe>
+      </div>
+      <a class="fmap-link" href="https://maps.google.com/?q=55.970744,-3.169536" target="_blank" rel="noopener noreferrer">
+        Open in Google Maps
+        <svg class="ico ico--up" aria-hidden="true" style="width:10px;height:10px"><use href="#i-arrowup"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <a class="fcta" href="training.html#apply" data-reveal aria-label="Sign up for training">
+    <div>
+      <p class="fcta__head">Want to train with us?</p>
+      <h2 class="h3">Interested in <span class="serif">Training?</span></h2>
+    </div>
+    <svg class="fcta__arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2"/></svg>
+  </a>
+</main>
+<footer data-reveal>
+  <div class="foot__grid">
+    <div>
+      <a class="foot__brand" href="index.html">Leith Victoria <span class="serif">Amateur</span> Athletic Club</a>
+      <a class="tlink foot__cta" href="training.html"><span class="roll"><span>Train with us</span><span aria-hidden="true">Train with us</span></span><svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <nav class="foot__col" aria-label="Club"><a href="training.html">Training</a><a href="our-boxers.html">Current boxers</a><a href="find-us.html">Find us</a></nav>
+    <div class="foot__col-wrap">
+      <nav class="foot__col" aria-label="Heritage"><a href="history.html">History</a><a href="title-winners.html">Title winners</a><a href="museum.html">Museum</a></nav>
+      <address class="foot__addr">28 Academy St.<br>Edinburgh EH6 7EF</address>
+    </div>
+    <div class="foot__badge"><img src="images/badge-static.svg" alt="Leith Victoria AAC" width="110" height="110"></div>
+  </div>
+  <div class="foot__bar">
+    <span class="b1">Scotland&rsquo;s oldest boxing club since 1919</span>
+    <a class="b2" href="privacy-policy.html">Privacy policy</a>
+    <span class="b3">&copy; Leith Victoria AAC, all rights reserved</span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

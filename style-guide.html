@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Guide | Leith Victoria AAC</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Style guide only — not part of the site proper */
+    .sg-page { padding-block: var(--sp-24); }
+    .sg-section { margin-top: var(--sp-24); }
+    .sg-section:first-child { margin-top: 0; }
+    .sg-heading {
+      font-family: var(--font-display);
+      font-size: var(--text-sm);
+      font-weight: var(--fw-semibold);
+      letter-spacing: var(--ls-wide);
+      text-transform: uppercase;
+      color: var(--clr-gold-500);
+      margin-bottom: var(--sp-8);
+      padding-bottom: var(--sp-3);
+      border-bottom: 1px solid var(--clr-border);
+    }
+    .sg-label {
+      font-size: var(--text-sm);
+      font-family: var(--font-body);
+      color: var(--clr-text-300);
+      margin-top: var(--sp-3);
+      letter-spacing: var(--ls-wide);
+    }
+    .sg-code {
+      font-family: 'Courier New', monospace;
+      font-size: var(--text-sm);
+      color: var(--clr-text-300);
+      background: var(--clr-bg-700);
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Colour swatches */
+    .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--sp-4); }
+    .swatch { border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--clr-border); }
+    .swatch__color { height: 72px; width: 100%; }
+    .swatch__body { padding: var(--sp-3) var(--sp-4); background: var(--clr-bg-700); }
+    .swatch__name { font-family: var(--font-display); font-size: var(--text-sm); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); }
+    .swatch__hex { font-family: 'Courier New', monospace; font-size: var(--text-sm); color: var(--clr-text-300); margin-top: var(--sp-1); }
+    .swatch__var { font-family: 'Courier New', monospace; font-size: var(--text-sm); color: var(--clr-text-300); margin-top: 2px; }
+
+    /* Type specimens */
+    .type-specimen { padding: var(--sp-6) var(--sp-8); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-lg); margin-bottom: var(--sp-4); }
+    .type-specimen__meta { display: flex; gap: var(--sp-6); flex-wrap: wrap; margin-top: var(--sp-4); padding-top: var(--sp-4); border-top: 1px solid var(--clr-border); }
+    .type-specimen__meta span { font-family: 'Courier New', monospace; font-size: var(--text-sm); color: var(--clr-text-300); }
+
+    /* Spacing scale */
+    .space-row { display: flex; align-items: center; gap: var(--sp-6); padding: var(--sp-3) 0; border-bottom: 1px solid var(--clr-border); }
+    .space-row__bar-wrap { width: 200px; }
+    .space-row__bar { background: var(--clr-gold-500); height: 16px; border-radius: 2px; opacity: 0.7; }
+    .space-row__info { display: flex; gap: var(--sp-6); }
+    .space-row__token { font-family: 'Courier New', monospace; font-size: var(--text-sm); color: var(--clr-gold-400); }
+    .space-row__value { font-size: var(--text-sm); color: var(--clr-text-300); }
+    .space-row__px { font-size: var(--text-sm); color: var(--clr-text-300); }
+
+    /* Component strip */
+    .sg-component { padding: var(--sp-8); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-lg); margin-bottom: var(--sp-4); }
+    .sg-component__label { font-family: var(--font-display); font-size: var(--text-sm); letter-spacing: var(--ls-wide); text-transform: uppercase; color: var(--clr-text-300); margin-bottom: var(--sp-6); }
+
+    .how-to {
+      background: var(--clr-bg-700);
+      border: 1px solid rgba(228, 203, 107, 0.25);
+      border-radius: var(--radius-lg);
+      padding: var(--sp-8) var(--sp-10);
+      margin-bottom: var(--sp-16);
+    }
+    .how-to h2 { font-size: var(--text-2xl); margin-bottom: var(--sp-6); }
+    .how-to ol { list-style: decimal; padding-left: var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-3); }
+    .how-to li { color: var(--clr-text-200); font-size: var(--text-base); line-height: var(--lh-normal); }
+    .how-to li strong { color: var(--clr-text-100); }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="nav container">
+      <a class="nav__logo" href="index.html">
+        <div class="nav__logo-name">Leith Victoria<span>Amateur Athletic Club</span></div>
+      </a>
+      <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="index.html">← Back to site</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="sg-page">
+    <div class="container">
+
+      <!-- Title -->
+      <div style="margin-bottom: var(--sp-12);">
+        <span class="section-label">Design system</span>
+        <h1 style="font-size: clamp(var(--text-4xl), 6vw, var(--text-5xl)); margin-top: var(--sp-3);">Style guide</h1>
+        <p style="color: var(--clr-text-200); margin-top: var(--sp-4); font-size: var(--text-lg);">
+          Leith Victoria AAC — all design tokens in one place.
+        </p>
+      </div>
+
+      <!-- How to use with Figma -->
+      <div class="how-to">
+        <h2>How to use this with Figma</h2>
+        <ol>
+          <li><strong>Review this page</strong> — every colour, font, size and spacing value used on the site is shown below with its CSS variable name and raw value.</li>
+          <li><strong>Build your Figma styles</strong> — create colour styles, text styles and spacing tokens in Figma using the values shown here. Use the hex codes and font names directly.</li>
+          <li><strong>Design your updates</strong> — redesign components, change colours, swap fonts, adjust spacing.</li>
+          <li><strong>Feed back to the site</strong> — tell me which tokens changed (e.g. <em>"change <code>--clr-gold-500</code> to #FF6B35"</em> or <em>"use Bebas Neue for headings"</em>) and I'll update <code>css/design-tokens.css</code> — the whole site updates automatically.</li>
+        </ol>
+      </div>
+
+      <!-- ── Colours ─────────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-colours">
+        <h2 class="sg-heading" id="sg-colours">Colours</h2>
+
+        <h3 style="font-family: var(--font-display); font-size: var(--text-base); color: var(--clr-text-300); letter-spacing: var(--ls-wide); text-transform: uppercase; margin-bottom: var(--sp-5); margin-top: var(--sp-8);">Backgrounds</h3>
+        <div class="swatch-grid">
+          <div class="swatch"><div class="swatch__color" style="background:#000000;"></div><div class="swatch__body"><p class="swatch__name">BG 950</p><p class="swatch__hex">#000000</p><p class="swatch__var">--clr-bg-950</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#13141A;"></div><div class="swatch__body"><p class="swatch__name">BG 900</p><p class="swatch__hex">#13141A</p><p class="swatch__var">--clr-bg-900</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#191C24;"></div><div class="swatch__body"><p class="swatch__name">BG 800</p><p class="swatch__hex">#191C24</p><p class="swatch__var">--clr-bg-800</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#1F232E;"></div><div class="swatch__body"><p class="swatch__name">BG 700</p><p class="swatch__hex">#1F232E</p><p class="swatch__var">--clr-bg-700</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#252B38;"></div><div class="swatch__body"><p class="swatch__name">BG 600</p><p class="swatch__hex">#252B38</p><p class="swatch__var">--clr-bg-600</p></div></div>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: var(--text-base); color: var(--clr-text-300); letter-spacing: var(--ls-wide); text-transform: uppercase; margin-bottom: var(--sp-5); margin-top: var(--sp-10);">Gold accent</h3>
+        <div class="swatch-grid">
+          <div class="swatch"><div class="swatch__color" style="background:#F5E38C;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Gold 300</p><p class="swatch__hex" style="color:#13141A;">#F5E38C</p><p class="swatch__var" style="color:#555;">--clr-gold-300</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#EDD470;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Gold 400</p><p class="swatch__hex" style="color:#13141A;">#EDD470</p><p class="swatch__var" style="color:#555;">--clr-gold-400</p></div></div>
+          <div class="swatch" style="outline: 2px solid var(--clr-gold-500); outline-offset: 2px;"><div class="swatch__color" style="background:#E4CB6B;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Gold 500 ★</p><p class="swatch__hex" style="color:#13141A;">#E4CB6B</p><p class="swatch__var" style="color:#555;">--clr-gold-500</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#C9AF50;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Gold 600</p><p class="swatch__hex" style="color:#13141A;">#C9AF50</p><p class="swatch__var" style="color:#555;">--clr-gold-600</p></div></div>
+        </div>
+
+        <h3 style="font-family: var(--font-display); font-size: var(--text-base); color: var(--clr-text-300); letter-spacing: var(--ls-wide); text-transform: uppercase; margin-bottom: var(--sp-5); margin-top: var(--sp-10);">Text</h3>
+        <div class="swatch-grid">
+          <div class="swatch"><div class="swatch__color" style="background:#F5F4F0;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Text 100</p><p class="swatch__hex" style="color:#13141A;">#F5F4F0</p><p class="swatch__var" style="color:#555;">--clr-text-100</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#CDD0D8;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Text 200</p><p class="swatch__hex" style="color:#13141A;">#CDD0D8</p><p class="swatch__var" style="color:#555;">--clr-text-200</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#8B93A8;"></div><div class="swatch__body"><p class="swatch__name" style="color:#13141A;">Text 300</p><p class="swatch__hex" style="color:#13141A;">#8B93A8</p><p class="swatch__var" style="color:#555;">--clr-text-300</p></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#000000; border: 1px solid rgba(255,255,255,0.1);"></div><div class="swatch__body"><p class="swatch__name">Text inverse</p><p class="swatch__hex">#000000</p><p class="swatch__var">--clr-text-inverse</p></div></div>
+        </div>
+      </section>
+
+      <!-- ── Typography ──────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-type">
+        <h2 class="sg-heading" id="sg-type">Typography</h2>
+
+        <div style="background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-lg); padding: var(--sp-6) var(--sp-8); margin-bottom: var(--sp-10);">
+          <p class="sg-label" style="margin-top:0; margin-bottom: var(--sp-4);">Single typeface — display &amp; body</p>
+          <p style="font-family: var(--font-display); font-size: var(--text-4xl); font-weight: var(--fw-bold); line-height: 1.1;">Switzer</p>
+          <p style="font-family: var(--font-display); font-size: var(--text-base); color: var(--clr-text-300); margin-top: var(--sp-3);">Aa Bb Cc Dd Ee — 0 1 2 3 4 5 6 7 8 9</p>
+          <p style="font-family: var(--font-display); font-size: var(--text-base); color: var(--clr-text-300); font-style: italic; margin-top: var(--sp-2);">Italic: Aa Bb Cc Dd Ee — 0 1 2 3 4 5 6 7 8 9</p>
+          <div style="display: flex; gap: var(--sp-8); flex-wrap: wrap; margin-top: var(--sp-5);">
+            <span style="font-family: var(--font-display); font-weight: 300; color: var(--clr-text-300);">300 Light</span>
+            <span style="font-family: var(--font-display); font-weight: 400; color: var(--clr-text-300);">400 Regular</span>
+            <span style="font-family: var(--font-display); font-weight: 500; color: var(--clr-text-300);">500 Medium</span>
+            <span style="font-family: var(--font-display); font-weight: 600; color: var(--clr-text-300);">600 Semibold</span>
+            <span style="font-family: var(--font-display); font-weight: 700; color: var(--clr-text-300);">700 Bold</span>
+            <span style="font-family: var(--font-display); font-weight: 900; color: var(--clr-text-300);">900 Black</span>
+          </div>
+          <p class="sg-label" style="margin-top: var(--sp-4);"><span class="sg-code">--font-display</span> &amp; <span class="sg-code">--font-body</span> · Variable font · Local web font</p>
+        </div>
+
+        <!-- Type scale -->
+        <div class="type-specimen">
+          <p style="font-family: var(--font-display); font-size: var(--text-5xl); font-weight: var(--fw-black); letter-spacing: var(--ls-heading); line-height: var(--lh-tight); text-transform: uppercase;">H1 / Hero</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Black</span><span><span class="sg-code">--text-5xl</span> · 4rem / 64px</span><span>Line height: <span class="sg-code">--lh-tight</span> 1.0</span><span>Tracking: <span class="sg-code">--ls-heading</span> 0.01em · Uppercase</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-display); font-size: var(--text-5xl); font-weight: var(--fw-black); letter-spacing: var(--ls-heading); line-height: var(--lh-snug); text-transform: uppercase;">H2 / Page title</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Black</span><span><span class="sg-code">--text-5xl</span> · 4rem / 64px fluid</span><span>Line height: <span class="sg-code">--lh-snug</span> 1.05</span><span>Uppercase</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-display); font-size: var(--text-3xl); font-weight: var(--fw-black); letter-spacing: var(--ls-heading); line-height: var(--lh-snug); text-transform: uppercase;">H3 / Section heading</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Black</span><span><span class="sg-code">--text-3xl</span> · 2.5rem / 40px</span><span>Uppercase</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--fw-semibold); letter-spacing: var(--ls-normal); line-height: var(--lh-normal);">H4 / Card title</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Semibold</span><span><span class="sg-code">--text-2xl</span> · 1.5rem / 24px</span><span>Line height: <span class="sg-code">--lh-normal</span> 1.35</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-display); font-size: var(--text-base); font-weight: var(--fw-semibold); letter-spacing: var(--ls-label); text-transform: uppercase; color: rgba(255, 255, 255, 0.64);">Section label / overline</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Semibold</span><span><span class="sg-code">--text-base</span> · 0.9375rem</span><span>Tracking: <span class="sg-code">--ls-label</span> 0.06em</span><span>Uppercase · Colour: white 64%</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-body); font-size: var(--text-lg); font-weight: var(--fw-medium); line-height: var(--lh-normal); color: var(--clr-text-200); max-width: 60ch;">Body-1 — large. Used for lead paragraphs and prominent descriptions. Clear and comfortable at reading size.</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Medium</span><span><span class="sg-code">--text-lg</span> · 1.0625rem / 17px</span><span>Line height: <span class="sg-code">--lh-normal</span> 1.35</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-body); font-size: var(--text-base); font-weight: var(--fw-medium); line-height: var(--lh-normal); color: var(--clr-text-200); max-width: 68ch;">Body-2 — base. Used for standard paragraphs throughout the site. Maintains comfortable readability on dark backgrounds.</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Medium</span><span><span class="sg-code">--text-base</span> · 0.9375rem / 15px</span><span>Line height: <span class="sg-code">--lh-normal</span> 1.35</span>
+          </div>
+        </div>
+        <div class="type-specimen">
+          <p style="font-family: var(--font-body); font-size: var(--text-sm); font-weight: var(--fw-medium); line-height: var(--lh-normal); color: var(--clr-text-300);">Body-3 — small text / captions / labels / metadata</p>
+          <div class="type-specimen__meta">
+            <span>Switzer Medium</span><span><span class="sg-code">--text-sm</span> · 0.78rem / ~12.5px</span>
+          </div>
+        </div>
+
+        <!-- Letter spacing -->
+        <h3 style="font-family: var(--font-display); font-size: var(--text-base); color: var(--clr-text-300); letter-spacing: var(--ls-wide); text-transform: uppercase; margin-bottom: var(--sp-5); margin-top: var(--sp-10);">Letter spacing</h3>
+        <div style="display: flex; flex-direction: column; gap: var(--sp-4);">
+          <div style="background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md); padding: var(--sp-5) var(--sp-6);">
+            <p style="font-family: var(--font-display); font-size: var(--text-lg); letter-spacing: var(--ls-normal);">Normal tracking — body text</p>
+            <p class="sg-label" style="margin-top: var(--sp-2);"><span class="sg-code">--ls-normal</span> · 0em</p>
+          </div>
+          <div style="background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md); padding: var(--sp-5) var(--sp-6);">
+            <p style="font-family: var(--font-display); font-size: var(--text-lg); letter-spacing: var(--ls-heading); text-transform: uppercase;">Heading tracking — H1–H3</p>
+            <p class="sg-label" style="margin-top: var(--sp-2);"><span class="sg-code">--ls-heading</span> · 0.01em</p>
+          </div>
+          <div style="background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md); padding: var(--sp-5) var(--sp-6);">
+            <p style="font-family: var(--font-display); font-size: var(--text-lg); letter-spacing: var(--ls-label); text-transform: uppercase;">Label tracking — section labels</p>
+            <p class="sg-label" style="margin-top: var(--sp-2);"><span class="sg-code">--ls-label</span> · 0.06em</p>
+          </div>
+          <div style="background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md); padding: var(--sp-5) var(--sp-6);">
+            <p style="font-family: var(--font-display); font-size: var(--text-lg); letter-spacing: var(--ls-wide); text-transform: uppercase;">Wide tracking — nav, buttons</p>
+            <p class="sg-label" style="margin-top: var(--sp-2);"><span class="sg-code">--ls-wide</span> · 0.08em</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Spacing ─────────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-spacing">
+        <h2 class="sg-heading" id="sg-spacing">Spacing scale</h2>
+        <div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 4px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-1</span><span class="space-row__value">0.25rem</span><span class="space-row__px">4px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 8px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-2</span><span class="space-row__value">0.5rem</span><span class="space-row__px">8px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 12px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-3</span><span class="space-row__value">0.75rem</span><span class="space-row__px">12px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 16px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-4</span><span class="space-row__value">1rem</span><span class="space-row__px">16px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 20px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-5</span><span class="space-row__value">1.25rem</span><span class="space-row__px">20px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 24px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-6</span><span class="space-row__value">1.5rem</span><span class="space-row__px">24px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 32px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-8</span><span class="space-row__value">2rem</span><span class="space-row__px">32px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 40px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-10</span><span class="space-row__value">2.5rem</span><span class="space-row__px">40px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 48px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-12</span><span class="space-row__value">3rem</span><span class="space-row__px">48px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 56px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-14</span><span class="space-row__value">3.5rem</span><span class="space-row__px">56px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 64px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-16</span><span class="space-row__value">4rem</span><span class="space-row__px">64px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 80px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-20</span><span class="space-row__value">5rem</span><span class="space-row__px">80px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 96px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-24</span><span class="space-row__value">6rem</span><span class="space-row__px">96px</span></div></div>
+          <div class="space-row"><div class="space-row__bar-wrap"><div class="space-row__bar" style="width: 128px;"></div></div><div class="space-row__info"><span class="space-row__token">--sp-32</span><span class="space-row__value">8rem</span><span class="space-row__px">128px</span></div></div>
+        </div>
+      </section>
+
+      <!-- ── Buttons ─────────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-buttons">
+        <h2 class="sg-heading" id="sg-buttons">Buttons</h2>
+        <div class="sg-component">
+          <p class="sg-component__label">All button variants</p>
+          <div class="btn-group" style="flex-wrap: wrap;">
+            <a href="#" class="btn btn--primary">Primary button</a>
+            <a href="#" class="btn btn--outline">Outline button</a>
+            <a href="#" class="btn btn--outline">Ghost / text button</a>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3,1fr); gap: var(--sp-4); margin-top: var(--sp-6);">
+          <div style="padding: var(--sp-5); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md);">
+            <p class="sg-label" style="margin-top:0; margin-bottom: var(--sp-3);">Primary</p>
+            <p class="sg-label">BG: <span class="sg-code">--clr-white</span> #FFFFFF</p>
+            <p class="sg-label">Text: <span class="sg-code">--clr-bg-900</span> #13141A</p>
+            <p class="sg-label">Hover BG: <span class="sg-code">--clr-text-100</span></p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-full</span> pill</p>
+            <p class="sg-label">Padding: 14px 24px</p>
+          </div>
+          <div style="padding: var(--sp-5); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md);">
+            <p class="sg-label" style="margin-top:0; margin-bottom: var(--sp-3);">Outline / Secondary</p>
+            <p class="sg-label">BG: <span class="sg-code">--clr-bg-900</span></p>
+            <p class="sg-label">Text: <span class="sg-code">--clr-white</span> #FFFFFF</p>
+            <p class="sg-label">Border: white 40%</p>
+            <p class="sg-label">Hover border: white 70%</p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-full</span> pill</p>
+          </div>
+          <div style="padding: var(--sp-5); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md);">
+            <p class="sg-label" style="margin-top:0; margin-bottom: var(--sp-3);">Ghost</p>
+            <p class="sg-label">BG: transparent</p>
+            <p class="sg-label">Text: <span class="sg-code">--clr-gold-500</span></p>
+            <p class="sg-label">No border</p>
+            <p class="sg-label">Hover: <span class="sg-code">--clr-gold-300</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Cards ───────────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-cards">
+        <h2 class="sg-heading" id="sg-cards">Cards</h2>
+        <div class="grid-2" style="margin-bottom: var(--sp-8);">
+          <article class="card">
+            <div class="card__img"></div>
+            <div class="card__body">
+              <p class="card__label">Category label</p>
+              <h3 class="card__title">Card title</h3>
+              <p class="card__text">Card body text — used for training class descriptions, museum info, and other content blocks.</p>
+            </div>
+            <div class="card__footer">
+              <span class="badge badge--gold">Tag</span>
+              <a href="#" class="btn btn--outline">Find out more</a>
+            </div>
+          </article>
+          <div style="padding: var(--sp-8); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-lg);">
+            <p class="sg-label" style="margin-top:0; margin-bottom: var(--sp-4);">Card tokens</p>
+            <p class="sg-label">BG: <span class="sg-code">--clr-bg-700</span> #1F232E</p>
+            <p class="sg-label">Border: <span class="sg-code">--clr-border</span> rgba(255,255,255,0.08)</p>
+            <p class="sg-label">Hover border: <span class="sg-code">--clr-border-strong</span></p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-lg</span> 16px</p>
+            <p class="sg-label">Hover: translateY(−3px) + shadow-lg</p>
+            <p class="sg-label" style="margin-top: var(--sp-6);">Image ratio: 16:9</p>
+            <p class="sg-label">Image placeholder BG: <span class="sg-code">--clr-bg-600</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Form ────────────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-form">
+        <h2 class="sg-heading" id="sg-form">Form elements</h2>
+        <div class="sg-component">
+          <p class="sg-component__label">Inputs, select, textarea</p>
+          <div class="form" style="max-width: 540px;">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="sg-text">Text input <span class="required">*</span></label>
+                <input class="form-input" type="text" id="sg-text" placeholder="Placeholder text">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="sg-select">Select</label>
+                <select class="form-select" id="sg-select">
+                  <option>Please select</option>
+                  <option>Option A</option>
+                  <option>Option B</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="sg-textarea">Textarea</label>
+              <textarea class="form-textarea" id="sg-textarea" placeholder="Longer input…" rows="3"></textarea>
+              <p class="form-hint">Helper / hint text sits below the field.</p>
+            </div>
+            <button class="btn btn--primary" type="button">Submit</button>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-4); margin-top: var(--sp-4);">
+          <div style="padding: var(--sp-5); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md);">
+            <p class="sg-label" style="margin-top:0;">Input tokens</p>
+            <p class="sg-label">BG: <span class="sg-code">--clr-bg-600</span></p>
+            <p class="sg-label">Border: <span class="sg-code">--clr-border-strong</span></p>
+            <p class="sg-label">Focus border: <span class="sg-code">--clr-gold-500</span></p>
+            <p class="sg-label">Focus ring: gold at 15% opacity</p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-md</span> 8px</p>
+          </div>
+          <div style="padding: var(--sp-5); background: var(--clr-bg-700); border: 1px solid var(--clr-border); border-radius: var(--radius-md);">
+            <p class="sg-label" style="margin-top:0;">Label tokens</p>
+            <p class="sg-label">Font: <span class="sg-code">--font-display</span></p>
+            <p class="sg-label">Size: <span class="sg-code">--text-sm</span></p>
+            <p class="sg-label">Weight: <span class="sg-code">--fw-semibold</span></p>
+            <p class="sg-label">Colour: <span class="sg-code">--clr-text-300</span></p>
+            <p class="sg-label">Required mark: <span class="sg-code">--clr-gold-500</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Shadows & radius ────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-shadow">
+        <h2 class="sg-heading" id="sg-shadow">Shadows &amp; radius</h2>
+        <div class="grid-3">
+          <div style="padding: var(--sp-8); background: var(--clr-bg-700); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); border: 1px solid var(--clr-border);">
+            <p class="sg-label" style="margin-top:0;">Shadow SM</p>
+            <p class="sg-label"><span class="sg-code">--shadow-sm</span></p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-sm</span> 4px</p>
+          </div>
+          <div style="padding: var(--sp-8); background: var(--clr-bg-700); border-radius: var(--radius-md); box-shadow: var(--shadow-md); border: 1px solid var(--clr-border);">
+            <p class="sg-label" style="margin-top:0;">Shadow MD</p>
+            <p class="sg-label"><span class="sg-code">--shadow-md</span></p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-md</span> 8px</p>
+          </div>
+          <div style="padding: var(--sp-8); background: var(--clr-bg-700); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); border: 1px solid var(--clr-border);">
+            <p class="sg-label" style="margin-top:0;">Shadow LG</p>
+            <p class="sg-label"><span class="sg-code">--shadow-lg</span></p>
+            <p class="sg-label">Radius: <span class="sg-code">--radius-lg</span> 16px</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Nav ─────────────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-nav">
+        <h2 class="sg-heading" id="sg-nav">Navigation</h2>
+        <div class="sg-component">
+          <p class="sg-component__label">Site header (sticky, blurred backdrop)</p>
+          <div style="background: rgba(13,14,18,0.94); border: 1px solid var(--clr-border); border-radius: var(--radius-md); padding: var(--sp-4) var(--sp-8); display: flex; align-items: center; justify-content: space-between; gap: var(--sp-8);">
+            <span style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: var(--fw-bold); letter-spacing: var(--ls-wide); text-transform: uppercase;">Leith Victoria</span>
+            <div style="display: flex; gap: var(--sp-1); align-items: center;">
+              <span style="padding: var(--sp-2) var(--sp-3); font-family: var(--font-display); font-size: var(--text-sm); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; color: var(--clr-text-200);">Training</span>
+              <span style="padding: var(--sp-2) var(--sp-3); font-family: var(--font-display); font-size: var(--text-sm); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; color: var(--clr-text-200);">Current boxers</span>
+              <span style="padding: var(--sp-2) var(--sp-3); font-family: var(--font-display); font-size: var(--text-sm); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; color: var(--clr-gold-500); background: rgba(228,203,107,0.07); border-radius: var(--radius-sm);">About ▾ ← dropdown</span>
+              <span style="padding: var(--sp-2) var(--sp-3); font-family: var(--font-display); font-size: var(--text-sm); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; color: var(--clr-text-200);">Find us</span>
+            </div>
+          </div>
+          <p class="sg-label" style="margin-top: var(--sp-4);">Height: <span class="sg-code">--header-height</span> 72px · Backdrop: blur(12px) · BG: rgba(13,14,18, 0.94)</p>
+          <p class="sg-label">Active link colour: <span class="sg-code">--clr-gold-500</span> with 7% opacity gold background</p>
+          <p class="sg-label">About dropdown contains: History · Museum · Title winners</p>
+          <p class="sg-label">Mobile breakpoint: 860px — hamburger toggle replaces inline links</p>
+        </div>
+      </section>
+
+      <!-- ── Breakpoints ─────────────────────────────────────── -->
+      <section class="sg-section" aria-labelledby="sg-bp">
+        <h2 class="sg-heading" id="sg-bp">Breakpoints</h2>
+        <div style="display: flex; flex-direction: column; gap: 1px; background: var(--clr-border); border: 1px solid var(--clr-border); border-radius: var(--radius-lg); overflow: hidden;">
+          <div style="background: var(--clr-bg-700); padding: var(--sp-4) var(--sp-6); display: flex; justify-content: space-between;"><span style="font-family: var(--font-display); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; font-size: var(--text-sm);">Mobile</span><span class="sg-label" style="margin-top:0;">&lt; 480px</span></div>
+          <div style="background: var(--clr-bg-700); padding: var(--sp-4) var(--sp-6); display: flex; justify-content: space-between;"><span style="font-family: var(--font-display); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; font-size: var(--text-sm);">Mobile L</span><span class="sg-label" style="margin-top:0;">480px – 760px</span></div>
+          <div style="background: var(--clr-bg-700); padding: var(--sp-4) var(--sp-6); display: flex; justify-content: space-between;"><span style="font-family: var(--font-display); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; font-size: var(--text-sm); color: var(--clr-gold-500);">Nav collapses ★</span><span class="sg-label" style="margin-top:0;">&lt; 860px</span></div>
+          <div style="background: var(--clr-bg-700); padding: var(--sp-4) var(--sp-6); display: flex; justify-content: space-between;"><span style="font-family: var(--font-display); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; font-size: var(--text-sm);">Tablet</span><span class="sg-label" style="margin-top:0;">760px – 1024px</span></div>
+          <div style="background: var(--clr-bg-700); padding: var(--sp-4) var(--sp-6); display: flex; justify-content: space-between;"><span style="font-family: var(--font-display); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; font-size: var(--text-sm);">Desktop</span><span class="sg-label" style="margin-top:0;">&gt; 1024px</span></div>
+          <div style="background: var(--clr-bg-700); padding: var(--sp-4) var(--sp-6); display: flex; justify-content: space-between;"><span style="font-family: var(--font-display); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); text-transform: uppercase; font-size: var(--text-sm);">Max content width</span><span class="sg-label" style="margin-top:0;"><span class="sg-code">--container-max</span> 2000px</span></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img class="footer__badge" src="images/badge-spin.svg" alt="" aria-hidden="true" width="120" height="120">
+          <div class="footer__brand-text">
+            <span class="footer__founded">Founded 1919</span>
+            <p class="footer__tagline">Scotland's oldest boxing club.</p>
+          </div>
+        </div>
+        <div class="footer__links">
+          <ul class="footer__col" role="list">
+            <li><a href="training.html">Training</a></li>
+            <li><a href="our-boxers.html">Current Boxers</a></li>
+            <li><a href="find-us.html">Find us</a></li>
+          </ul>
+          <ul class="footer__col" role="list">
+            <li><a href="history.html">History</a></li>
+            <li><a href="title-winners.html">Title Winners</a></li>
+            <li><a href="museum.html">Museum</a></li>
+          </ul>
+          <address class="footer__address">
+            28 Academy St.<br>Edinburgh EH6 7EF
+          </address>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; Leith Victoria AAC, all rights reserved.</p>
+        <a href="privacy-policy.html">Privacy policy</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museum — Leith Victoria AAC</title>
+<meta name="description" content="The Leith Victoria AAC museum tells the story of over 100 years of the club. Open by appointment at the Bell Gymnasium.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .mhero{padding:clamp(140px,18vw,200px) var(--pad) var(--section);position:relative;}
+  .mhero .mark{position:absolute;right:var(--pad);top:clamp(140px,18vw,200px);}
+  .mhero h1{margin-top:var(--s5);}
+  .mbody{padding:0 var(--pad) var(--section);}
+  .mbody .lead{max-width:30ch;}
+  .mbody .copy{font-size:16px;color:var(--grey-1);line-height:1.65;}
+  .mbody .copy+.copy{margin-top:var(--s5);}
+  .mwhats{margin-top:var(--s9);padding-top:var(--s7);border-top:1px solid var(--line-soft);}
+  .mwhats__label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);display:block;margin-bottom:var(--s6);}
+  .mwhats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);}
+  .mwhats-cell{background:var(--ink);padding:var(--s5) var(--s6);font-size:13px;font-weight:500;color:var(--grey-1);text-transform:uppercase;letter-spacing:.06em;line-height:1.4;}
+  .mvideo{padding:0 var(--pad) var(--section);}
+  .mvideo video{width:100%;display:block;}
+  .mvisit{padding:0 var(--pad) var(--section);border-top:1px solid var(--line-soft);padding-top:var(--section);}
+  .mvisit__inner{max-width:min(640px,100%);}
+  .mvisit h2{margin-top:var(--s4);}
+  .mvisit .copy{font-size:16px;color:var(--grey-1);line-height:1.65;margin-top:var(--s6);}
+  .mvisit .copy+.copy{margin-top:var(--s5);}
+  .mvisit__ctas{margin-top:var(--s8);display:flex;gap:40px;flex-wrap:wrap;}
+  .mfooter-cta{padding:0 var(--pad) var(--section);border-top:1px solid var(--line-soft);padding-top:var(--section);}
+  .mfooter-cta__label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);margin-bottom:var(--s4);display:block;}
+  .mfooter-cta h2{margin-bottom:var(--s8);}
+  .mfooter-links{display:flex;gap:40px;flex-wrap:wrap;}
+  @media(max-width:640px){.mwhats-grid{grid-template-columns:repeat(2,1fr);}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-arrowup" viewBox="0 0 14 14"><path d="M11.95 2.05L2.05 11.95" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 2H12V11" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-target" viewBox="0 0 12 12"><line x1="6" y1="0" x2="6" y2="4" stroke="currentColor"/><line x1="6" y1="8" x2="6" y2="12" stroke="currentColor"/><line x1="12" y1="6" x2="8" y2="6" stroke="currentColor"/><line x1="4" y1="6" x2="0" y2="6" stroke="currentColor"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="head">
+  <a class="brand" href="index.html">Leith Victoria<span>Amateur Athletic Club</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="training.html">Training</a>
+    <div class="nav__dd">
+      <a href="about.html" class="nav__dd-btn">About<svg class="ico ico--chev nav__dd-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+      <ul class="nav__dd-menu" role="list">
+        <li><a href="history.html">History</a></li>
+        <li><a href="title-winners.html">Title winners</a></li>
+        <li><a href="museum.html" aria-current="page">Museum</a></li>
+      </ul>
+    </div>
+    <a href="find-us.html">Find us</a>
+  </nav>
+  <button class="nav__toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main>
+  <section class="mhero" aria-label="Museum">
+    <span class="mark" aria-hidden="true"><svg class="ico ico--target"><use href="#i-target"/></svg></span>
+    <span class="label">Open since 2015</span>
+    <h1 class="h2" style="margin-top:var(--s5);">Our <span class="serif">Museum</span></h1>
+  </section>
+
+  <section class="mbody" data-reveal aria-labelledby="museum-about">
+    <p class="lead" id="museum-about"><span class="sig">Over 100 years of the club &mdash; told through its <span class="serif">artefacts.</span></span></p>
+    <p class="copy" style="margin-top:var(--s7);">The Museum was lovingly created by our Secretary, Douglas Fraser, and has been open since 2015. It tells the story of Leith Victoria through the medals, photographs, letters and memorabilia accumulated over more than a century of amateur boxing.</p>
+    <p class="copy">The displays represent generations of boxers who trained and competed under the Leith Victoria name &mdash; many of them Scottish champions, some British title holders, and all part of the club&rsquo;s long history.</p>
+  </section>
+
+  <section class="mvideo" data-reveal aria-label="Museum video">
+    <video controls preload="none" poster="images/dougie-museum-poster.jpg">
+      <source src="images/dougie-museum.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section class="mvisit" data-reveal aria-labelledby="visit-heading">
+    <div class="mvisit__inner">
+      <span class="label">Plan your visit</span>
+      <h2 class="h3" id="visit-heading" style="margin-top:var(--s4);">How to <span class="serif">Visit</span></h2>
+      <p class="copy">The Museum is located at the Bell Gymnasium and is open to the public by appointment only &mdash; if you&rsquo;re interested in arranging a visit, get in touch and we&rsquo;ll be happy to help.</p>
+      <div class="mvisit__ctas">
+        <a class="tlink" href="mailto:douglas.lvaac@hotmail.co.uk">
+          <span class="roll"><span>Get in touch</span><span aria-hidden="true">Get in touch</span></span>
+          <svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="tlink" href="find-us.html">
+          <span class="roll"><span>Find us</span><span aria-hidden="true">Find us</span></span>
+          <svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer data-reveal>
+  <div class="foot__grid">
+    <div>
+      <a class="foot__brand" href="index.html">Leith Victoria <span class="serif">Amateur</span> Athletic Club</a>
+      <a class="tlink foot__cta" href="training.html"><span class="roll"><span>Train with us</span><span aria-hidden="true">Train with us</span></span><svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <nav class="foot__col" aria-label="Club"><a href="training.html">Training</a><a href="our-boxers.html">Current boxers</a><a href="find-us.html">Find us</a></nav>
+    <div class="foot__col-wrap">
+      <nav class="foot__col" aria-label="Heritage"><a href="history.html">History</a><a href="title-winners.html">Title winners</a><a href="museum.html">Museum</a></nav>
+      <address class="foot__addr">28 Academy St.<br>Edinburgh EH6 7EF</address>
+    </div>
+    <div class="foot__badge"><img src="images/badge-static.svg" alt="Leith Victoria AAC" width="110" height="110"></div>
+  </div>
+  <div class="foot__bar">
+    <span class="b1">Scotland&rsquo;s oldest boxing club since 1919</span>
+    <a class="b2" href="privacy-policy.html">Privacy policy</a>
+    <span class="b3">&copy; Leith Victoria AAC, all rights reserved</span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

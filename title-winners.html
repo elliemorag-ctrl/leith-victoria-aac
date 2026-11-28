@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Title Winners — Leith Victoria AAC</title>
+<meta name="description" content="A full record of title achievements by Leith Victoria AAC members from 1920 to the present day.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  /* ── hero ── */
+  .tw-hero{padding:clamp(140px,18vw,200px) var(--pad) var(--section);position:relative;}
+  .tw-hero .mark{position:absolute;right:var(--pad);top:clamp(140px,18vw,200px);}
+  .tw-hero h1{margin-top:var(--s5);}
+  .tw-hero .lead{margin-top:var(--s7);max-width:36ch;}
+
+  /* ── stats ── */
+  .tw-stats{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);padding:clamp(40px,5vw,64px) var(--pad);display:flex;gap:clamp(var(--s6),5vw,var(--s9));flex-wrap:wrap;}
+  .tw-stat b{display:block;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:800;line-height:1;letter-spacing:-.01em;}
+  .tw-stat span{display:block;font-size:11px;color:var(--grey-2);font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-top:var(--s2);}
+
+  /* ── timeline ── */
+  .tw-timeline{padding:var(--section) var(--pad);}
+  .tw-timeline__hd{margin-bottom:var(--s9);}
+  .tw-timeline__hd .eyebrow{display:block;margin-bottom:var(--s5);}
+  .tw-note{font-size:12px;color:var(--grey-2);margin-top:var(--s4);display:flex;align-items:baseline;gap:var(--s3);}
+  .tw-note__mark{color:var(--paper);font-weight:700;}
+
+  .tw-era{border-top:1px solid var(--line-soft);padding-top:var(--s4);margin-top:var(--s9);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--grey-2);}
+  .tw-era:first-child{margin-top:0;}
+  .tw-entry{display:grid;grid-template-columns:64px 1fr;gap:var(--s5);padding:var(--s4) 0;border-bottom:1px solid var(--line-soft);}
+  .tw-entry__year{font-size:12px;font-weight:600;color:var(--grey-2);letter-spacing:.02em;padding-top:2px;font-variant-numeric:tabular-nums;line-height:1.4;}
+  .tw-entry__text{font-size:15px;color:var(--grey-1);line-height:1.55;}
+  .tw-entry--hi .tw-entry__text{color:var(--paper);}
+
+  /* ── honours ── */
+  .tw-honours{padding:var(--section) var(--pad);border-top:1px solid var(--line-soft);}
+  .tw-honours__hd{margin-bottom:var(--s9);}
+  .tw-honours__hd .eyebrow{display:block;margin-bottom:var(--s5);}
+  .tw-hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--s5);}
+  .tw-hcard{border:1px solid var(--line-soft);padding:var(--s6);}
+  .tw-hcard__cat{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-2);margin-bottom:var(--s4);}
+  .tw-hcard__title{font-size:clamp(1rem,1.4vw,1.2rem);font-weight:800;line-height:1.15;margin-bottom:var(--s5);color:var(--paper);text-transform:uppercase;letter-spacing:-.01em;}
+  .tw-hentry{display:grid;grid-template-columns:64px 1fr;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line-soft);}
+  .tw-hentry:last-child{border-bottom:0;padding-bottom:0;}
+  .tw-hentry__year{font-size:11px;font-weight:600;color:var(--grey-2);font-variant-numeric:tabular-nums;padding-top:1px;line-height:1.4;}
+  .tw-hentry__name{font-size:13px;color:var(--grey-1);line-height:1.4;}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-arrowup" viewBox="0 0 14 14"><path d="M11.95 2.05L2.05 11.95" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 2H12V11" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-target" viewBox="0 0 12 12"><line x1="6" y1="0" x2="6" y2="4" stroke="currentColor"/><line x1="6" y1="8" x2="6" y2="12" stroke="currentColor"/><line x1="12" y1="6" x2="8" y2="6" stroke="currentColor"/><line x1="4" y1="6" x2="0" y2="6" stroke="currentColor"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="head">
+  <a class="brand" href="index.html">Leith Victoria<span>Amateur Athletic Club</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="training.html">Training</a>
+    <div class="nav__dd">
+      <a href="about.html" class="nav__dd-btn">About<svg class="ico ico--chev nav__dd-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+      <ul class="nav__dd-menu" role="list">
+        <li><a href="history.html">History</a></li>
+        <li><a href="title-winners.html" aria-current="page">Title winners</a></li>
+        <li><a href="museum.html">Museum</a></li>
+      </ul>
+    </div>
+    <a href="find-us.html">Find us</a>
+  </nav>
+  <button class="nav__toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main>
+
+  <section class="tw-hero" aria-labelledby="tw-h1">
+    <span class="mark" aria-hidden="true"><svg class="ico ico--target"><use href="#i-target"/></svg></span>
+    <span class="eyebrow">Est. 1919 &nbsp;&middot;&nbsp; Over a century of success</span>
+    <h1 class="h2" id="tw-h1">
+      <span class="linemask"><span>Title</span></span>
+      <span class="linemask"><span><span class="serif">Winners</span></span></span>
+    </h1>
+    <p class="lead" data-reveal>A complete record of Leith Victoria A.A.C. title achievements from 1920 to the present day &mdash; from Antwerp to the Commonwealth Games, and everything in between.</p>
+  </section>
+
+  <div class="tw-stats" aria-label="Honours summary" data-reveal>
+    <div class="tw-stat"><b>2</b><span>World champions</span></div>
+    <div class="tw-stat"><b>4</b><span>European champions</span></div>
+    <div class="tw-stat"><b>3</b><span>Olympic medallists</span></div>
+    <div class="tw-stat"><b>6</b><span>Commonwealth medallists</span></div>
+    <div class="tw-stat"><b>11</b><span>ABA champions</span></div>
+    <div class="tw-stat"><b>51</b><span>Scottish open champions</span></div>
+  </div>
+
+  <section class="tw-timeline" aria-labelledby="timeline-h">
+    <div class="tw-timeline__hd" data-reveal>
+      <span class="eyebrow">Year by year</span>
+      <h2 class="h3" id="timeline-h">Achievements <span class="serif">1920&ndash;2022</span></h2>
+      <p class="tw-note"><span class="tw-note__mark">&#9670;</span> Achievements unique to Leith Victoria A.A.C. are highlighted.</p>
+    </div>
+
+    <div class="tw-era">1920s</div>
+    <div class="tw-entry tw-entry--hi" data-reveal><span class="tw-entry__year">1920</span><p class="tw-entry__text">George McKenzie won the Scottish Bantamweight Title and the A.B.A Title.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal style="--d:.04s"><span class="tw-entry__year">1920</span><p class="tw-entry__text">Olympic Games in Antwerp &mdash; Alex Ireland won Silver at Welterweight; George McKenzie won Bronze at Bantamweight.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1921</span><p class="tw-entry__text">Alex Ireland won the Scottish Championship at Welterweight and the A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1921</span><p class="tw-entry__text">J. Roberts won the Scottish Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1921</span><p class="tw-entry__text">T. Herbison won the Scottish Bantamweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1922</span><p class="tw-entry__text">G. E. MacKie won the Scottish Flyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1922</span><p class="tw-entry__text">George Renouf won the Scottish Lightweight Title and the A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1923</span><p class="tw-entry__text">George McKenzie won the Scottish Flyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1923</span><p class="tw-entry__text">W. White won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1923</span><p class="tw-entry__text">W. MacLean won the Scottish Lightweight Title.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal><span class="tw-entry__year">1924</span><p class="tw-entry__text">Olympic Games in Paris &mdash; Jim McKenzie won a Silver medal, making this the first pair of boxing brothers to win an Olympic medal.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1924</span><p class="tw-entry__text">W. White won the Scottish Lightweight Title and the A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1925</span><p class="tw-entry__text">Johnny Hill won the Scottish Flyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1925</span><p class="tw-entry__text">J.J. Robertson won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1926</span><p class="tw-entry__text">Johnny Hill won the Scottish Flyweight Title and the A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1926</span><p class="tw-entry__text">P. Donaldson won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1926</span><p class="tw-entry__text">J.J. Robertson won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1926</span><p class="tw-entry__text">J. McKenzie won the Scottish Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.16s"><span class="tw-entry__year">1926</span><p class="tw-entry__text">William Adams won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1927</span><p class="tw-entry__text">Jim Rolland won the Scottish Flyweight Title and A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1927</span><p class="tw-entry__text">J. McKenzie won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1927</span><p class="tw-entry__text">Eugene Henderson won the Scottish Welterweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1928</span><p class="tw-entry__text">H. Milne won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1928</span><p class="tw-entry__text">George Smith won the East of Scotland Flyweight Title.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal style="--d:.08s"><span class="tw-entry__year">1928</span><p class="tw-entry__text">Johnny Hill won the Flyweight World Title, becoming Scotland&rsquo;s first World Boxing Champion.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1929</span><p class="tw-entry__text">George Smith won the East of Scotland Flyweight Title and Bantamweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1929</span><p class="tw-entry__text">H. Milne won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1929</span><p class="tw-entry__text">J. McKenzie won the Scottish Heavyweight Title.</p></div>
+
+    <div class="tw-era">1930s</div>
+    <div class="tw-entry tw-entry--hi" data-reveal><span class="tw-entry__year">1930</span><p class="tw-entry__text">Eastern District Championships &mdash; the club achieved seven Champions out of a possible eight. A record that stands to this day.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal style="--d:.06s"><span class="tw-entry__year">1930</span><p class="tw-entry__text">British Empire Games in Hamilton, Canada &mdash; Jim Rolland won Gold, becoming the first Scot and Briton to win Empire Games (Commonwealth Games) Gold.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1930</span><p class="tw-entry__text">Jim Rolland won the Scottish Lightweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1930</span><p class="tw-entry__text">D. McGarry won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1930</span><p class="tw-entry__text">Alex Bell won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1931</span><p class="tw-entry__text">Alex Bell won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1931</span><p class="tw-entry__text">Alex Bell won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1931</span><p class="tw-entry__text">J. Connelly won the Scottish Flyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1932</span><p class="tw-entry__text">Alex Bell won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1933</span><p class="tw-entry__text">Alex Bell won the Scottish Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1933</span><p class="tw-entry__text">M. Fallin won the Scottish Flyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1933</span><p class="tw-entry__text">J. Connelly won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1934</span><p class="tw-entry__text">D. Cockburn won the Scottish Lightweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1934</span><p class="tw-entry__text">J. Connelly won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1934</span><p class="tw-entry__text">Alex Bell won the Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1934</span><p class="tw-entry__text">J. MacLeod won the Scottish Welterweight title.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal style="--d:.16s"><span class="tw-entry__year">1934</span><p class="tw-entry__text">The British ABA finals &mdash; for the first time since 1903, the entire Scottish squad came from Leith Victoria A.A.C. in all four weights. The club won the Queens Trophy Award, awarded annually to Scotland&rsquo;s most successful boxing club.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1936</span><p class="tw-entry__text">A. Hutchison won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1937</span><p class="tw-entry__text">J. Watson won the Scottish Bantamweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1937</span><p class="tw-entry__text">Alex Watson won the Scottish Light-Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1938</span><p class="tw-entry__text">R. Watson won the Scottish Flyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1938</span><p class="tw-entry__text">R. Watson won the Scottish Bantamweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1938</span><p class="tw-entry__text">Alex Watson won the Scottish Light Heavyweight and the Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1938</span><p class="tw-entry__text">Alex Bell won the Scottish Professional Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.16s"><span class="tw-entry__year">1938</span><p class="tw-entry__text">P. McConnell won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1939</span><p class="tw-entry__text">R. Watson won the Scottish Flyweight Title, Bantamweight Title, and the A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.04s"><span class="tw-entry__year">1939</span><p class="tw-entry__text">J. Watson won the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.08s"><span class="tw-entry__year">1939</span><p class="tw-entry__text">Alex Watson won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1939</span><p class="tw-entry__text">P. McConnell won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.16s"><span class="tw-entry__year">1939</span><p class="tw-entry__text">Throughout the 1930s Leith Victoria A.A.C. took part in weekly league contests between West of Scotland boxers in six-round contests.</p></div>
+
+    <div class="tw-era">1940s</div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1940</span><p class="tw-entry__text">7th December &mdash; James MacLean won the Featherweight Eastern District Title in the Leith Town Hall. A week later, on 14th December, James won the Eastern District Lightweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1940</span><p class="tw-entry__text">C. Muir won the Scottish Light Heavyweight and Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1941</span><p class="tw-entry__text">8th February &mdash; James MacLean won the Scottish Lightweight Title; 8th March &mdash; the Scottish Featherweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1941</span><p class="tw-entry__text">C. Muir won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1942</span><p class="tw-entry__text">Alex Watson won the Scottish Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1943</span><p class="tw-entry__text">James MacLean won the Scottish Welterweight Title and Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1943</span><p class="tw-entry__text">Alex Watson won the Scottish Light Heavyweight Title and Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1944</span><p class="tw-entry__text">James MacLean won the Scottish Middleweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1944</span><p class="tw-entry__text">Alex Watson won the Scottish Light Heavyweight Title and A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1945</span><p class="tw-entry__text">J. Kenny won the Scottish Bantamweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1945</span><p class="tw-entry__text">Alex Watson won the Scottish Light Heavyweight Title and the A.B.A. Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1945&ndash;47</span><p class="tw-entry__text">Following the Second World War and extensive redevelopment within the Leith area, Leith Victoria A.A.C. moved to Kinnaird Hall in the Kirkgate.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1946</span><p class="tw-entry__text">R. Ogg won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1946</span><p class="tw-entry__text">Alex Stevenson won the Scottish Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1947</span><p class="tw-entry__text">J. Flannigan won the Scottish Welterweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1947</span><p class="tw-entry__text">Alex Stevenson won the Scottish Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1947</span><p class="tw-entry__text">Alex Watson won the A.B.A Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1948</span><p class="tw-entry__text">Eric Bell won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1948</span><p class="tw-entry__text">Alex Stevenson won the Scottish Heavyweight Title.</p></div>
+
+    <div class="tw-era">1950s &amp; 1960s</div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1950</span><p class="tw-entry__text">G. Gowans won the Scottish Lightweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1951</span><p class="tw-entry__text">Marshall Bell won the Scottish Light Heavyweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1952</span><p class="tw-entry__text">V. Curran won the Scottish Lightweight Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">1952</span><p class="tw-entry__text">J. Allan won the Scottish Welterweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1953&ndash;58</span><p class="tw-entry__text">George Hands won the Scottish Featherweight Title. Jackie Brown won the Scottish ABA, British ABA, and British Empire Flyweight Title.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal><span class="tw-entry__year">1958</span><p class="tw-entry__text">Commonwealth Games in Cardiff &mdash; Jackie Brown won Gold at Flyweight.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal><span class="tw-entry__year">1961</span><p class="tw-entry__text">Bill Sutherley won the Scottish Heavyweight Title at the age of 18 years and 11 days &mdash; the youngest boxer to win a National heavyweight title. After waiting forty-four years he received entry into the Guinness World Records in 2006.</p></div>
+
+    <div class="tw-era">1970s &amp; 1980s</div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1970</span><p class="tw-entry__text">Kinnaird Hall was demolished due to Leith&rsquo;s redevelopment. The club moved to an old Leith Fire Station in Junction Street, then a church hall in Cockburn Street, a shop in Sandport Street, then into Leith Community Centre.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1979</span><p class="tw-entry__text">Kenny McClorey won the Eastern District Junior title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1988</span><p class="tw-entry__text">The club moved to 28 Academy Street.</p></div>
+
+    <div class="tw-era">1990s</div>
+    <div class="tw-entry tw-entry--hi" data-reveal><span class="tw-entry__year">1993</span><p class="tw-entry__text">Bradley Welsh won the Scottish and British ABA Lightweight Title, being the last Scotsman to win the original British ABA Lightweight Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1994</span><p class="tw-entry__text">John Wilson won the Silver medal at Light Heavyweight at the Commonwealth Games in Victoria, Canada.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1996</span><p class="tw-entry__text">Alex Arthur won the Scottish Championships.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1997</span><p class="tw-entry__text">Alex Arthur won the Scottish Championships.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1998</span><p class="tw-entry__text">Alex Arthur won the Scottish Championships.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal style="--d:.06s"><span class="tw-entry__year">1998</span><p class="tw-entry__text">Alex Arthur won the Gold Medal at the Commonwealth Games in Kuala Lumpur, Malaysia.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">1998</span><p class="tw-entry__text">Lee Sharp, quarter finalist at the Commonwealth Games in Kuala Lumpur, Malaysia.</p></div>
+    <div class="tw-entry tw-entry--hi" data-reveal style="--d:.18s"><span class="tw-entry__year">1998</span><p class="tw-entry__text">Douglas Fraser refereed the first official female sanctioned international bout between Scotland and Wales in Scotland.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">1999</span><p class="tw-entry__text">Alex Arthur won the Scottish Championship.</p></div>
+
+    <div class="tw-era">2000s &ndash; present</div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2004</span><p class="tw-entry__text">Stephen Simmons won Scottish Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2005</span><p class="tw-entry__text">Stephen Simmons won Scottish Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2006</span><p class="tw-entry__text">Stephen Simmons reached the Commonwealth Games quarterfinals in Melbourne, Australia.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2010</span><p class="tw-entry__text">Stephen Simmons won a Bronze medal at the Commonwealth Games in Delhi, India.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2012</span><p class="tw-entry__text">Hamman Saddique won the 42kg Scottish Youth Novice Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2013</span><p class="tw-entry__text">Connor McCallum won the 57kg Scottish Youth Novice Championship.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">2013</span><p class="tw-entry__text">Caleb Rutherford won the 69kg Scottish Youth Novice Championship.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">2013</span><p class="tw-entry__text">Ross Welsh won the 81kg Scottish Senior Novice Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2014</span><p class="tw-entry__text">Graham Readman won the 75kg Scottish Youth Novice Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2015</span><p class="tw-entry__text">Connor McCallum won the 57kg Scottish Youth Intermediate Championship.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">2015</span><p class="tw-entry__text">Ross Welsh won the 81kg Scottish Senior Intermediate Championship.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.12s"><span class="tw-entry__year">2015</span><p class="tw-entry__text">Hamman Saddique won the 49kg Scottish Youth Open Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2016</span><p class="tw-entry__text">Blaine Ferguson won the 36kg Scottish School Boy Intermediate Championship.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2018</span><p class="tw-entry__text">Harrison Baxter won the 43kg Scottish School Boy Open Title.</p></div>
+    <div class="tw-entry" data-reveal style="--d:.06s"><span class="tw-entry__year">2018</span><p class="tw-entry__text">Gary Fairgrieve won the Super Heavyweight Open Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2019</span><p class="tw-entry__text">Megan Reid won the 64kg Scottish Open Title.</p></div>
+    <div class="tw-entry" data-reveal><span class="tw-entry__year">2022</span><p class="tw-entry__text">Luke Dunbar won the Scottish Novice 56kg.</p></div>
+  </section>
+
+  <section class="tw-honours" aria-labelledby="honours-h" data-reveal>
+    <div class="tw-honours__hd">
+      <span class="eyebrow">Summary</span>
+      <h2 class="h3" id="honours-h">Honours <span class="serif">List</span></h2>
+    </div>
+    <div class="tw-hgrid">
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Professional</p>
+        <h3 class="tw-hcard__title">2 world champions</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1928&ndash;29</span><span class="tw-hentry__name">Johnny Hill (Fly &mdash; undisputed)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2008</span><span class="tw-hentry__name">Alex Arthur (Super-Feather) W.B.O.</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Professional</p>
+        <h3 class="tw-hcard__title">4 European champions</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1914&ndash;16</span><span class="tw-hentry__name">James &lsquo;Tancy&rsquo; Lee (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1926&ndash;27</span><span class="tw-hentry__name">Alex Ireland (Middle)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1928&ndash;29</span><span class="tw-hentry__name">Johnny Hill (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2005&ndash;06</span><span class="tw-hentry__name">Alex Arthur (Super-Feather)</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Professional</p>
+        <h3 class="tw-hcard__title">3 British Empire &amp; Commonwealth champions</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1928&ndash;29</span><span class="tw-hentry__name">Alex Ireland (Middle)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1962&ndash;63</span><span class="tw-hentry__name">Jackie Brown (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2004&ndash;06</span><span class="tw-hentry__name">Alex Arthur (Super-Feather)</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Professional</p>
+        <h3 class="tw-hcard__title">6 British champions</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1914&ndash;15</span><span class="tw-hentry__name">James &lsquo;Tancy&rsquo; Lee (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1924&ndash;25</span><span class="tw-hentry__name">George McKenzie (Feather)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1926&ndash;27</span><span class="tw-hentry__name">Alex Ireland (Middle)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1927&ndash;28</span><span class="tw-hentry__name">Johnny Hill (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1962&ndash;63</span><span class="tw-hentry__name">Jackie Brown (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2002&ndash;06</span><span class="tw-hentry__name">Alex Arthur (Super-Feather) &times;2</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Amateur</p>
+        <h3 class="tw-hcard__title">3 Olympic medallists</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1920</span><span class="tw-hentry__name">Alex Ireland (Welter) Silver</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1920</span><span class="tw-hentry__name">George McKenzie (Bantam) Bronze</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1924</span><span class="tw-hentry__name">James McKenzie (Fly) Silver</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Amateur</p>
+        <h3 class="tw-hcard__title">2 European championship medallists</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1924</span><span class="tw-hentry__name">James McKenzie (Fly) Gold</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2006</span><span class="tw-hentry__name">Fundo Mahura (Middle) Bronze</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Amateur</p>
+        <h3 class="tw-hcard__title">6 Commonwealth Games medallists</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1930</span><span class="tw-hentry__name">Jim Rolland (Light) Gold</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1934</span><span class="tw-hentry__name">Tommy Wells (Bantam) Bronze</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1958</span><span class="tw-hentry__name">Jackie Brown (Fly) Gold</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1994</span><span class="tw-hentry__name">John Wilson (Lt-Heavy) Silver</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1998</span><span class="tw-hentry__name">Alex Arthur (Feather) Gold</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2010</span><span class="tw-hentry__name">Stephen Simmons (Heavy) Bronze</span></div>
+      </div>
+
+      <div class="tw-hcard">
+        <p class="tw-hcard__cat">Amateur</p>
+        <h3 class="tw-hcard__title">11 A.B.A. champions</h3>
+        <div class="tw-hentry"><span class="tw-hentry__year">1920</span><span class="tw-hentry__name">George McKenzie (Bantam)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1921</span><span class="tw-hentry__name">Alex Ireland (Welter)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1922</span><span class="tw-hentry__name">George Renouf (Light)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1924</span><span class="tw-hentry__name">Walter White (Light)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1926</span><span class="tw-hentry__name">Johnny Hill (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1927</span><span class="tw-hentry__name">Jim Rolland (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1939</span><span class="tw-hentry__name">Bobby Watson (Bantam)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1944&ndash;47</span><span class="tw-hentry__name">Alex &lsquo;Bud&rsquo; Watson (Lt-Heavy) &times;3</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1958</span><span class="tw-hentry__name">Jackie Brown (Fly)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">1993</span><span class="tw-hentry__name">Bradley Welsh (Light)</span></div>
+        <div class="tw-hentry"><span class="tw-hentry__year">2018</span><span class="tw-hentry__name">Megan Reid</span></div>
+      </div>
+
+    </div>
+  </section>
+
+
+</main>
+<footer data-reveal>
+  <div class="foot__grid">
+    <div>
+      <a class="foot__brand" href="index.html">Leith Victoria <span class="serif">Amateur</span> Athletic Club</a>
+      <a class="tlink foot__cta" href="training.html"><span class="roll"><span>Train with us</span><span aria-hidden="true">Train with us</span></span><svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <nav class="foot__col" aria-label="Club"><a href="training.html">Training</a><a href="our-boxers.html">Current boxers</a><a href="find-us.html">Find us</a></nav>
+    <div class="foot__col-wrap">
+      <nav class="foot__col" aria-label="Heritage"><a href="history.html">History</a><a href="title-winners.html">Title winners</a><a href="museum.html">Museum</a></nav>
+      <address class="foot__addr">28 Academy St.<br>Edinburgh EH6 7EF</address>
+    </div>
+    <div class="foot__badge"><img src="images/badge-static.svg" alt="Leith Victoria AAC" width="110" height="110"></div>
+  </div>
+  <div class="foot__bar">
+    <span class="b1">Scotland&rsquo;s oldest boxing club since 1919</span>
+    <a class="b2" href="privacy-policy.html">Privacy policy</a>
+    <span class="b3">&copy; Leith Victoria AAC, all rights reserved</span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Leith Victoria AAC</title>
+<meta name="description" content="Leith Victoria AAC is Scotland's oldest boxing club, founded in 1919. Learn about our history, our coaches and our community in Leith, Edinburgh.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  /* ── hero ── */
+  .about-hero{padding:clamp(140px,18vw,200px) var(--pad) var(--section);position:relative;}
+  .about-hero .mark{position:absolute;right:var(--pad);top:clamp(140px,18vw,200px);}
+  .about-hero h1{margin-top:var(--s5);}
+  .about-hero .lead{margin-top:var(--s7);max-width:46ch;}
+
+  /* ── body ── */
+  .about-body{padding:0 var(--pad) var(--section);}
+  .about-body__inner{max-width:680px;}
+  .about-body__inner .eyebrow{display:block;margin-bottom:var(--s6);}
+  .about-body__inner .copy p+p{margin-top:var(--s5);}
+
+  /* ── media ── */
+  .about-media{border-top:1px solid var(--line-soft);padding:0 var(--pad) var(--section);}
+  .about-media__meta{padding-top:var(--s7);padding-bottom:var(--s6);display:flex;align-items:baseline;justify-content:space-between;gap:var(--s6);}
+  .about-media__label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);}
+  .about-media__caption{font-size:14px;color:var(--grey-1);line-height:1.5;}
+  .about-media__embed{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;}
+  .about-media__embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
+  .about-media__embed+.about-media__meta{margin-top:var(--s9);}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-arrowup" viewBox="0 0 14 14"><path d="M11.95 2.05L2.05 11.95" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 2H12V11" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="i-target" viewBox="0 0 12 12"><line x1="6" y1="0" x2="6" y2="4" stroke="currentColor"/><line x1="6" y1="8" x2="6" y2="12" stroke="currentColor"/><line x1="12" y1="6" x2="8" y2="6" stroke="currentColor"/><line x1="4" y1="6" x2="0" y2="6" stroke="currentColor"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="head">
+  <a class="brand" href="index.html">Leith Victoria<span>Amateur Athletic Club</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="training.html">Training</a>
+    <div class="nav__dd">
+      <a href="about.html" class="nav__dd-btn" aria-current="page">About<svg class="ico ico--chev nav__dd-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+      <ul class="nav__dd-menu" role="list">
+        <li><a href="history.html">History</a></li>
+        <li><a href="title-winners.html">Title winners</a></li>
+        <li><a href="museum.html">Museum</a></li>
+      </ul>
+    </div>
+    <a href="find-us.html">Find us</a>
+  </nav>
+  <button class="nav__toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main>
+
+  <section class="about-hero" aria-labelledby="about-h1">
+    <span class="mark" aria-hidden="true"><svg class="ico ico--target"><use href="#i-target"/></svg></span>
+    <span class="eyebrow">Est. 1919</span>
+    <h1 class="h2" id="about-h1">
+      <span class="linemask"><span>About</span></span>
+      <span class="linemask"><span><span class="serif">Leith Victoria</span></span></span>
+    </h1>
+    <p class="lead" data-reveal>Leith Victoria AAC is Scotland's oldest boxing club — over a century of developing champions, building community and keeping the sport alive in the port of <span class="serif">Leith.</span></p>
+  </section>
+
+  <section class="about-body" aria-labelledby="about-intro">
+    <div class="about-body__inner">
+      <span class="eyebrow" data-reveal>The club</span>
+      <div class="copy" data-reveal style="--d:.06s">
+        <p>Founded in 1919 by a group of Leith men who had returned from the First World War, Leith Victoria has never closed its doors. For more than a century the club has trained boxers of every level — from complete beginners taking their first step into the sport, to Scottish, British, Commonwealth, European and World champions.</p>
+        <p>Today we train out of 28 Academy Street in the heart of Leith, running sessions five evenings a week under the guidance of Scotland-qualified coaches. We welcome everyone: male and female, junior and senior, recreational and competitive. The sport of boxing teaches discipline, fitness and respect — the values that have kept this club together across generations.</p>
+        <p>As Scotland's oldest boxing club we carry a proud heritage, and we take that responsibility seriously. The gym doors have been open through two world wars, economic recessions and a global pandemic. They remain open today.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-media" aria-labelledby="about-media-label" data-reveal>
+    <div class="about-media__meta">
+      <span class="about-media__label" id="about-media-label">Featured</span>
+      <p class="about-media__caption">Celebrity Antiques Road Trip visits a historic boxing club in Leith</p>
+    </div>
+    <div class="about-media__embed">
+      <iframe src="https://www.bbc.co.uk/programmes/p05mn17r/player" title="Celebrity Antiques Road Trip — Leith Victoria AAC" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <div class="about-media__meta">
+      <span class="about-media__label">Film</span>
+      <p class="about-media__caption">Leith Victoria by Written in Film</p>
+    </div>
+    <div class="about-media__embed">
+      <iframe src="https://www.youtube.com/embed/w1FYoPf6-sc" title="Leith Victoria by Written in Film" loading="lazy" allowfullscreen></iframe>
+    </div>
+  </section>
+
+</main>
+<footer data-reveal>
+  <div class="foot__grid">
+    <div>
+      <a class="foot__brand" href="index.html">Leith Victoria <span class="serif">Amateur</span> Athletic Club</a>
+      <a class="tlink foot__cta" href="training.html"><span class="roll"><span>Train with us</span><span aria-hidden="true">Train with us</span></span><svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <nav class="foot__col" aria-label="Club"><a href="training.html">Training</a><a href="our-boxers.html">Current boxers</a><a href="find-us.html">Find us</a></nav>
+    <div class="foot__col-wrap">
+      <nav class="foot__col" aria-label="Heritage"><a href="history.html">History</a><a href="title-winners.html">Title winners</a><a href="museum.html">Museum</a></nav>
+      <address class="foot__addr">28 Academy St.<br>Edinburgh EH6 7EF</address>
+    </div>
+    <div class="foot__badge"><img src="images/badge-static.svg" alt="Leith Victoria AAC" width="110" height="110"></div>
+  </div>
+  <div class="foot__bar">
+    <span class="b1">Scotland&rsquo;s oldest boxing club since 1919</span>
+    <a class="b2" href="privacy-policy.html">Privacy policy</a>
+    <span class="b3">&copy; Leith Victoria AAC, all rights reserved</span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
