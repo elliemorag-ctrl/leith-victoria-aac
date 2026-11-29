@@ -1,10 +1,10 @@
 [
-  { "name": "Oliver Woznuiak", "birthYear": 2009, "weight": "80 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice — Under 19s" },
-  { "name": "Roberto Garcia",  "birthYear": 2009, "weight": "80 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice — Under 19s" },
-  { "name": "Leon Wood",       "birthYear": 2007, "weight": "60 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice" },
-  { "name": "Leon Brown",      "birthYear": 2007, "weight": "75 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice" },
-  { "name": "Alex Clark",      "birthYear": 2000, "weight": "80 kg", "class": "Senior", "bouts": 4, "won": 0, "lost": 0, "comments": "White Collar" },
-  { "name": "Jordan Hunter",   "birthYear": 1995, "weight": "70 kg", "class": "Senior", "bouts": 2, "won": 0, "lost": 0, "comments": "White Collar" },
-  { "name": "Joe Reynolds",    "birthYear": 2005, "weight": "73 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice" },
-  { "name": "Andrew Mackenzie","birthYear": 1991, "weight": "87 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice" }
+  { "name": "Oliver Woznuiak", "birthYear": 2009, "weight": "80 kg", "class": "Senior", "bouts": 2, "won": 1, "lost": 1, "comments": "Novice — Under 19s" },
+  { "name": "Roberto Garcia",  "birthYear": 2009, "weight": "80 kg", "class": "Senior", "bouts": 4, "won": 1, "lost": 3, "comments": "Novice — Under 19s" },
+  { "name": "Leon Wood",       "birthYear": 2007, "weight": "60 kg", "class": "Senior", "bouts": 2, "won": 0, "lost": 2, "comments": "Novice" },
+  { "name": "Leon Brown",      "birthYear": 2007, "weight": "75 kg", "class": "Senior", "bouts": 7, "won": 4, "lost": 3, "comments": "Novice" },
+  { "name": "Alex Clark",      "birthYear": 2000, "weight": "80 kg", "class": "Senior", "bouts": 1, "won": 1, "lost": 0, "comments": "White Collar" },
+  { "name": "Jordan Hunter",   "birthYear": 1995, "weight": "70 kg", "class": "Senior", "bouts": 1, "won": 0, "lost": 1, "comments": "White Collar" },
+  { "name": "Joe Reynolds",    "birthYear": 2005, "weight": "73 kg", "class": "Senior", "bouts": 0, "won": 0, "lost": 0, "comments": "Novice — not available till December" },
+  { "name": "Andrew Mackenzie","birthYear": 1991, "weight": "87 kg", "class": "Senior", "bouts": 2, "won": 1, "lost": 1, "comments": "Novice — not available till December" }
 ]
