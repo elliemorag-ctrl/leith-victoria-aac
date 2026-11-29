@@ -85,7 +85,7 @@
     var tbody = document.getElementById('boxer-table-body');
     if (!tbody) return;
     var year = new Date().getFullYear();
-    fetch('/data/boxers.json')
+    fetch('data/boxers.json')
       .then(function (r) { return r.json(); })
       .then(function (boxers) {
         tbody.innerHTML = boxers.map(function (b) {
