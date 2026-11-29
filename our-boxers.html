@@ -14,7 +14,7 @@
 
 
   .bxtable-wrap{padding:0 var(--pad) var(--section);overflow-x:auto;-webkit-overflow-scrolling:touch;}
-  .bxtable{width:100%;border-collapse:collapse;min-width:560px;}
+  .bxtable{width:100%;border-collapse:collapse;min-width:720px;}
   .bxtable thead th{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);text-align:left;padding:0 var(--s4) var(--s4);border-bottom:1px solid var(--line);}
   .bxtable thead th:first-child{padding-left:0;}
   .bxtable tbody tr{border-bottom:1px solid var(--line-soft);}
@@ -71,6 +71,9 @@
           <th scope="col">Age</th>
           <th scope="col">Weight</th>
           <th scope="col">Class</th>
+          <th scope="col">Bouts</th>
+          <th scope="col">Won</th>
+          <th scope="col">Lost</th>
           <th scope="col">Comments</th>
         </tr>
       </thead>
@@ -91,6 +94,9 @@
             '<td>' + (year - b.birthYear) + '</td>' +
             '<td>' + b.weight + '</td>' +
             '<td>' + b.class + '</td>' +
+            '<td>' + b.bouts + '</td>' +
+            '<td>' + b.won + '</td>' +
+            '<td>' + b.lost + '</td>' +
             '<td><span class="bx-comment">' + b.comments + '</span></td>' +
             '</tr>';
         }).join('');
