@@ -167,7 +167,7 @@ button.tlink{width:fit-content;justify-self:start;}
 .sess-img img{width:100%;display:block;}
 
 /* ---------- sponsors ---------- */
-.spons{position:relative;padding:var(--section) var(--pad);margin:0 var(--pad) var(--section);}
+.spons{position:relative;padding:100px var(--pad);margin:0 var(--pad) var(--section);}
 .spons__frame{position:absolute;inset:0;pointer-events:none;}
 .corner{position:absolute;width:16px;height:16px;border:1px solid var(--line);}
 .corner.tl{top:0;left:0;border-right:0;border-bottom:0;}
