@@ -203,7 +203,7 @@ footer{border-top:1px solid var(--line);padding:var(--section) var(--pad) 28px;}
 .foot__col a:hover{color:var(--paper);}
 .foot__col-wrap{display:flex;flex-direction:column;gap:var(--s6);}
 .foot__addr{font-size:14px;color:var(--grey-1);line-height:1.6;font-style:normal;}
-.foot__badge img{width:clamp(80px,6vw,110px);height:auto;display:block;}
+.foot__badge img{width:clamp(100px,8vw,150px);height:auto;display:block;}
 .foot__bar{display:flex;justify-content:space-between;align-items:center;gap:var(--s6);margin-top:clamp(80px,10vw,140px);
   font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-2);}
 .foot__bar .b3{text-align:right;}
