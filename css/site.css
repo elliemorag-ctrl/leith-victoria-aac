@@ -67,7 +67,7 @@ body::after{content:'';position:fixed;top:-150px;left:-150px;right:-150px;bottom
 
 .copy{font-weight:400;color:var(--grey-1);}
 .copy .sig,.sig{color:var(--paper);font-weight:600;}
-.lead{font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.55;font-weight:400;letter-spacing:-.01em;color:var(--grey-1);max-width:46ch;}
+.lead{font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.55;font-weight:400;letter-spacing:-.01em;color:var(--grey-1);max-width:52ch;}
 .lead .sig{color:var(--paper);font-weight:600;}
 .lead .serif{color:var(--paper);}
 
