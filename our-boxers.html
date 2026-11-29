@@ -12,6 +12,19 @@
   .bxhero h1{margin-top:var(--s5);}
   .bxhero .lead{margin-top:var(--s7);max-width:28ch;}
   .bxjoin{padding:var(--section) var(--pad);border-top:1px solid var(--line-soft);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s7);}
+
+  .bxtable-wrap{padding:0 var(--pad) var(--section);overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .bxtable{width:100%;border-collapse:collapse;min-width:560px;}
+  .bxtable thead th{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);text-align:left;padding:0 var(--s4) var(--s4);border-bottom:1px solid var(--line);}
+  .bxtable thead th:first-child{padding-left:0;}
+  .bxtable tbody tr{border-bottom:1px solid var(--line-soft);}
+  .bxtable tbody tr:nth-child(even){background:rgba(255,255,255,0.025);}
+  .bxtable tbody td{padding:var(--s5) var(--s4);font-size:14px;color:var(--grey-1);line-height:1.4;vertical-align:top;}
+  .bxtable tbody td:first-child{padding-left:0;color:var(--paper);font-weight:600;}
+  .bxtable .bx-comment{color:var(--grey-2);font-size:13px;}
+  @media(max-width:600px){
+    .bxtable-wrap{margin:0 calc(-1 * var(--pad));padding:0 var(--pad) var(--section);}
+  }
 </style>
 </head>
 <body>
@@ -50,41 +63,77 @@
     <p class="lead" data-reveal>Meet the current members of Leith Victoria AAC. From novices to experienced competitors, our club is home to boxers at every level.</p>
   </section>
 
-  <section class="coaches" aria-label="Boxer profiles">
-    <article class="coach" data-reveal style="--d:0s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.06s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.12s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.18s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.06s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.12s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.18s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article><article class="coach" data-reveal style="--d:.24s">
-      <div class="coach__role">[PLACEHOLDER: Weight class · Level]</div>
-      <div class="coach__head"><h3 class="coach__name">[PLACEHOLDER: Name]</h3><div class="coach__img"></div></div>
-      <p class="coach__copy">[PLACEHOLDER: Short bio or boxing background.]</p>
-    </article>
-  </section>
+  <div class="bxtable-wrap" data-reveal>
+    <table class="bxtable" aria-label="Current boxers">
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Date of birth</th>
+          <th scope="col">Weight</th>
+          <th scope="col">Class</th>
+          <th scope="col">Comments</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Oliver Woznuiak</td>
+          <td>21 Apr 2009</td>
+          <td>80 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">Novice &mdash; Under 19s</span></td>
+        </tr>
+        <tr>
+          <td>Roberto Garcia</td>
+          <td>13 Mar 2009</td>
+          <td>80 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">Novice &mdash; Under 19s</span></td>
+        </tr>
+        <tr>
+          <td>Leon Wood</td>
+          <td>13 Jul 2007</td>
+          <td>60 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">Novice</span></td>
+        </tr>
+        <tr>
+          <td>Leon Brown</td>
+          <td>12 Feb 2007</td>
+          <td>75 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">Novice</span></td>
+        </tr>
+        <tr>
+          <td>Alex Clark</td>
+          <td>01 Apr 2000</td>
+          <td>80 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">4 White Collar bouts</span></td>
+        </tr>
+        <tr>
+          <td>Jordan Hunter</td>
+          <td>02 Sep 1995</td>
+          <td>70 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">2 White Collar bouts</span></td>
+        </tr>
+        <tr>
+          <td>Joe Reynolds</td>
+          <td>26 Mar 2005</td>
+          <td>73 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">Novice</span></td>
+        </tr>
+        <tr>
+          <td>Andrew Mackenzie</td>
+          <td>12 Nov 1991</td>
+          <td>87 kg</td>
+          <td>Senior</td>
+          <td><span class="bx-comment">Novice</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 
   <section class="bxjoin" aria-labelledby="bxjoin-h">
     <h2 class="h3" id="bxjoin-h" data-reveal>Interested in <span class="serif">Training</span>?</h2>
