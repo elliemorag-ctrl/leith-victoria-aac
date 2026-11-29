@@ -34,15 +34,19 @@
 
   /* medals carousel */
   .medals{padding-bottom:var(--section);}
-  .medals__hd{padding:0 var(--pad) var(--s8);display:flex;align-items:baseline;justify-content:space-between;gap:var(--s6);}
+  .medals__hd{padding:0 var(--pad) var(--s8);display:flex;align-items:center;justify-content:space-between;gap:var(--s6);}
   .medals__outer{position:relative;overflow:hidden;}
   .medals__track{display:flex;gap:16px;will-change:transform;user-select:none;}
   .medals__track.is-dragging{cursor:grabbing;}
-  .medals__slide{flex:0 0 clamp(200px,28vw,400px);}
-  .medals__slide img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover;pointer-events:none;}
+  .medals__slide{flex:0 0 clamp(200px,28vw,400px);position:relative;overflow:hidden;}
+  .medals__slide img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover;pointer-events:none;transition:filter .35s,opacity .35s;}
+  .medals__slide:hover img{filter:blur(5px);opacity:.35;}
+  .medals__overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:var(--s5);opacity:0;transition:opacity .35s;pointer-events:none;}
+  .medals__slide:hover .medals__overlay{opacity:1;}
+  .medals__overlay span{color:#fff;font-size:clamp(10px,1.3vw,13px);font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.4;}
   .medals__arrows{display:flex;gap:var(--s4);}
-  .medals__btn{width:44px;height:44px;border:1px solid var(--line-soft);background:transparent;color:var(--grey-1);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none;transition:border-color .2s,color .2s;}
-  .medals__btn:hover{border-color:var(--paper);color:var(--paper);}
+  .medals__btn{width:44px;height:44px;border:none;background:transparent;color:var(--grey-1);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none;transition:color .2s;}
+  .medals__btn:hover{color:var(--paper);}
   @media(max-width:640px){
     .medals__slide{flex-basis:72vw;}
     .medals__hd{flex-direction:column;gap:var(--s5);}
@@ -114,24 +118,48 @@
   </section>
   <script>
   (function () {
-    var IMGS = ['medal-01','medal-02','medal-03','medal-04','medal-05','medal-06','medal-07',
-                'medal-08','medal-09','medal-10','medal-11','medal-12','medal-13','medal-14',
-                'medal-15','medal-16','medal-17','medal-18','medal-19','medal-20','medal-21'];
-    var COUNT = IMGS.length;
+    var MEDALS = [
+      {f:'medal-01',t:'1922 United Scottish Amateur Boxing'},
+      {f:'medal-02',t:'1923 Scotland v Denmark—Cigar Box / Silver Cigar Box'},
+      {f:'medal-03',t:'1924 Paris Olympic Medal'},
+      {f:'medal-04',t:'1924 Olympic (back)'},
+      {f:'medal-05',t:'1927 United Scottish Amateur Boxing'},
+      {f:'medal-06',t:'1928 Amsterdam Olympic Medal'},
+      {f:'medal-07',t:'1928 Olympic (back)'},
+      {f:'medal-08',t:'1928 Scottish Amateur Boxing'},
+      {f:'medal-09',t:'1930 British Empire Games Medal'},
+      {f:'medal-10',t:'1930 B.E.G. (back)'},
+      {f:'medal-11',t:'1933 Scotland v Norway—Silver Plate'},
+      {f:'medal-12',t:'1933 Scotland v Norway—Official Badge'},
+      {f:'medal-13',t:'1933 Scotland v Norway (back)'},
+      {f:'medal-14',t:'1934 British Empire Games—Lapel Badge'},
+      {f:'medal-15',t:'1934 Scottish Amateur Boxing'},
+      {f:'medal-16',t:'1934 British Empire Games Medal'},
+      {f:'medal-17',t:'1939 European Championships Medal'},
+      {f:'medal-18',t:'1939 Scottish Amateur Boxing'},
+      {f:'medal-19',t:'1939 S.A.B.A. (back)'},
+      {f:'medal-20',t:'1947 European Championships Medal'},
+      {f:'medal-21',t:'1948 London Olympic Medal'}
+    ];
+    var COUNT = MEDALS.length;
     var track = document.getElementById('medalsTrack');
     if (!track) return;
 
     // Build triple set for infinite loop
-    var allImgs = IMGS.concat(IMGS).concat(IMGS);
-    allImgs.forEach(function (name) {
+    var allMedals = MEDALS.concat(MEDALS).concat(MEDALS);
+    allMedals.forEach(function (m) {
       var slide = document.createElement('div');
       slide.className = 'medals__slide';
       var img = document.createElement('img');
-      img.src = 'images/medals/' + name + '.avif';
-      img.alt = 'Leith Victoria AAC medal';
+      img.src = 'images/medals/' + m.f + '.avif';
+      img.alt = m.t;
       img.loading = 'lazy';
       img.decoding = 'async';
+      var overlay = document.createElement('div');
+      overlay.className = 'medals__overlay';
+      overlay.innerHTML = '<span>' + m.t + '</span>';
       slide.appendChild(img);
+      slide.appendChild(overlay);
       track.appendChild(slide);
     });
 
