@@ -24,12 +24,6 @@
   .fitem address{font-size:clamp(16px,1.5vw,20px);color:var(--paper);}
   .fmap-link{display:inline-flex;align-items:center;gap:var(--s3);font-size:12px;font-weight:500;letter-spacing:.06em;color:var(--grey-2);margin-top:var(--s4);border-bottom:1px solid var(--line-soft);padding-bottom:2px;transition:color .2s;}
   .fmap-link:hover{color:var(--grey-1);}
-  .fcta{padding:var(--section) var(--pad);border-top:1px solid var(--line-soft);display:flex;align-items:center;justify-content:space-between;gap:var(--s7);flex-wrap:wrap;color:inherit;text-decoration:none;cursor:pointer;}
-  .fcta__head{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--grey-2);margin-bottom:var(--s4);}
-  .fcta__arrow{width:40px;height:40px;flex-shrink:0;color:var(--grey-1);transform:rotate(180deg);transition:color .25s,transform .25s;}
-  .fcta:hover .fcta__arrow{color:var(--paper);transform:rotate(180deg) translateX(-8px);}
-  .fcta .h3{transition:opacity .25s;}
-  .fcta:hover .h3{opacity:.7;}
   @media(max-width:820px){.fbody{grid-template-columns:1fr;}.fmap{order:-1;}}
 </style>
 </head>
@@ -105,11 +99,8 @@
   </section>
 
   <a class="fcta" href="training.html#apply" data-reveal aria-label="Sign up for training">
-    <div>
-      <p class="fcta__head">Want to train with us?</p>
-      <h2 class="h3">Interested in <span class="serif">Training?</span></h2>
-    </div>
-    <svg class="fcta__arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2"/></svg>
+    <h2 class="h3">Interested in <span class="serif">Training?</span></h2>
+    <svg class="fcta__arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none" width="40" height="40"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2"/></svg>
   </a>
 </main>
 <footer data-reveal>

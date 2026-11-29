@@ -11,7 +11,7 @@
   .bxhero .mark{position:absolute;right:var(--pad);top:clamp(140px,18vw,200px);}
   .bxhero h1{margin-top:var(--s5);}
   .bxhero .lead{margin-top:var(--s7);max-width:28ch;}
-  .bxjoin{padding:var(--section) var(--pad);border-top:1px solid var(--line-soft);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s7);}
+
 
   .bxtable-wrap{padding:0 var(--pad) var(--section);overflow-x:auto;-webkit-overflow-scrolling:touch;}
   .bxtable{width:100%;border-collapse:collapse;min-width:560px;}
@@ -135,11 +135,10 @@
     </table>
   </div>
 
-  <section class="bxjoin" aria-labelledby="bxjoin-h">
-    <h2 class="h3" id="bxjoin-h" data-reveal>Interested in <span class="serif">Training</span>?</h2>
-    <p class="lead" data-reveal style="--d:.06s"><span class="sig">We welcome boxers of all levels.</span> Sign up for a session and come and see what the club is about.</p>
-    <a class="tlink" href="training.html" data-reveal style="--d:.12s"><span class="roll"><span>Train with us</span><span aria-hidden="true">Train with us</span></span><svg class="ico ico--r" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-  </section>
+  <a class="fcta" href="training.html#apply" data-reveal aria-label="Sign up for training">
+    <h2 class="h3">Interested in <span class="serif">Training?</span></h2>
+    <svg class="fcta__arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none" width="40" height="40"><path d="M1.35 7.67H15.35M7.72 14.67L1.35 7.67L7.72 0.67" stroke="currentColor" stroke-width="2"/></svg>
+  </a>
 
 </main>
 <footer data-reveal>

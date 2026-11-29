@@ -208,6 +208,13 @@ footer{border-top:1px solid var(--line);padding:var(--section) var(--pad) 28px;}
   font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-2);}
 .foot__bar .b3{text-align:right;}
 
+/* ---------- full-width CTA ---------- */
+.fcta{padding:var(--section) var(--pad);border-top:1px solid var(--line-soft);display:flex;align-items:center;justify-content:space-between;gap:var(--s7);flex-wrap:wrap;color:inherit;text-decoration:none;cursor:pointer;}
+.fcta__arrow{width:40px;height:40px;min-width:40px;flex:none;color:var(--grey-1);transform:rotate(180deg);transition:color .25s,transform .25s;}
+.fcta:hover .fcta__arrow{color:var(--paper);transform:rotate(180deg) translateX(-8px);}
+.fcta .h3{transition:opacity .25s;}
+.fcta:hover .h3{opacity:.7;}
+
 /* ---------- motion ---------- */
 /* hero line-mask load-in */
 .linemask{display:block;overflow:hidden;}
