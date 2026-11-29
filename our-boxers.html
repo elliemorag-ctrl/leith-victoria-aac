@@ -63,77 +63,43 @@
     <p class="lead" data-reveal>Meet the current members of Leith Victoria AAC. From novices to experienced competitors, our club is home to boxers at every level.</p>
   </section>
 
-  <div class="bxtable-wrap" data-reveal>
+  <div class="bxtable-wrap" id="boxer-table-wrap" data-reveal>
     <table class="bxtable" aria-label="Current boxers">
       <thead>
         <tr>
           <th scope="col">Name</th>
-          <th scope="col">Birth year</th>
+          <th scope="col">Age</th>
           <th scope="col">Weight</th>
           <th scope="col">Class</th>
           <th scope="col">Comments</th>
         </tr>
       </thead>
-      <tbody>
-        <tr>
-          <td>Oliver Woznuiak</td>
-          <td>2009</td>
-          <td>80 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">Novice &mdash; Under 19s</span></td>
-        </tr>
-        <tr>
-          <td>Roberto Garcia</td>
-          <td>2009</td>
-          <td>80 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">Novice &mdash; Under 19s</span></td>
-        </tr>
-        <tr>
-          <td>Leon Wood</td>
-          <td>2007</td>
-          <td>60 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">Novice</span></td>
-        </tr>
-        <tr>
-          <td>Leon Brown</td>
-          <td>2007</td>
-          <td>75 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">Novice</span></td>
-        </tr>
-        <tr>
-          <td>Alex Clark</td>
-          <td>2000</td>
-          <td>80 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">4 White Collar bouts</span></td>
-        </tr>
-        <tr>
-          <td>Jordan Hunter</td>
-          <td>1995</td>
-          <td>70 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">2 White Collar bouts</span></td>
-        </tr>
-        <tr>
-          <td>Joe Reynolds</td>
-          <td>2005</td>
-          <td>73 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">Novice</span></td>
-        </tr>
-        <tr>
-          <td>Andrew Mackenzie</td>
-          <td>1991</td>
-          <td>87 kg</td>
-          <td>Senior</td>
-          <td><span class="bx-comment">Novice</span></td>
-        </tr>
-      </tbody>
+      <tbody id="boxer-table-body"></tbody>
     </table>
   </div>
+  <script>
+  (function () {
+    var tbody = document.getElementById('boxer-table-body');
+    if (!tbody) return;
+    var year = new Date().getFullYear();
+    fetch('/data/boxers.json')
+      .then(function (r) { return r.json(); })
+      .then(function (boxers) {
+        tbody.innerHTML = boxers.map(function (b) {
+          return '<tr>' +
+            '<td>' + b.name + '</td>' +
+            '<td>' + (year - b.birthYear) + '</td>' +
+            '<td>' + b.weight + '</td>' +
+            '<td>' + b.class + '</td>' +
+            '<td><span class="bx-comment">' + b.comments + '</span></td>' +
+            '</tr>';
+        }).join('');
+      })
+      .catch(function () {
+        tbody.innerHTML = '<tr><td colspan="5" style="color:var(--grey-2);padding:var(--s7) 0;">Unable to load boxer register.</td></tr>';
+      });
+  })();
+  </script>
 
   <a class="fcta" href="training.html#apply" data-reveal aria-label="Sign up for training">
     <h2 class="h3">Interested in <span class="serif">Training?</span></h2>

@@ -1,0 +1,10 @@
+[
+  { "name": "Oliver Woznuiak", "birthYear": 2009, "weight": "80 kg", "class": "Senior", "comments": "Novice — Under 19s" },
+  { "name": "Roberto Garcia",  "birthYear": 2009, "weight": "80 kg", "class": "Senior", "comments": "Novice — Under 19s" },
+  { "name": "Leon Wood",       "birthYear": 2007, "weight": "60 kg", "class": "Senior", "comments": "Novice" },
+  { "name": "Leon Brown",      "birthYear": 2007, "weight": "75 kg", "class": "Senior", "comments": "Novice" },
+  { "name": "Alex Clark",      "birthYear": 2000, "weight": "80 kg", "class": "Senior", "comments": "4 White Collar bouts" },
+  { "name": "Jordan Hunter",   "birthYear": 1995, "weight": "70 kg", "class": "Senior", "comments": "2 White Collar bouts" },
+  { "name": "Joe Reynolds",    "birthYear": 2005, "weight": "73 kg", "class": "Senior", "comments": "Novice" },
+  { "name": "Andrew Mackenzie","birthYear": 1991, "weight": "87 kg", "class": "Senior", "comments": "Novice" }
+]
