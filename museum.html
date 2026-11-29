@@ -31,6 +31,22 @@
   .mfooter-cta h2{margin-bottom:var(--s8);}
   .mfooter-links{display:flex;gap:40px;flex-wrap:wrap;}
   @media(max-width:640px){.mwhats-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* medals carousel */
+  .medals{padding-bottom:var(--section);}
+  .medals__hd{padding:0 var(--pad) var(--s8);display:flex;align-items:baseline;justify-content:space-between;gap:var(--s6);}
+  .medals__outer{position:relative;overflow:hidden;}
+  .medals__track{display:flex;gap:16px;will-change:transform;user-select:none;}
+  .medals__track.is-dragging{cursor:grabbing;}
+  .medals__slide{flex:0 0 clamp(200px,28vw,400px);}
+  .medals__slide img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover;pointer-events:none;}
+  .medals__arrows{display:flex;gap:var(--s4);}
+  .medals__btn{width:44px;height:44px;border:1px solid var(--line-soft);background:transparent;color:var(--grey-1);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none;transition:border-color .2s,color .2s;}
+  .medals__btn:hover{border-color:var(--paper);color:var(--paper);}
+  @media(max-width:640px){
+    .medals__slide{flex-basis:72vw;}
+    .medals__hd{flex-direction:column;gap:var(--s5);}
+  }
 </style>
 </head>
 <body>
@@ -76,6 +92,109 @@
       Your browser does not support the video tag.
     </video>
   </section>
+
+  <section class="medals" data-reveal aria-label="Medal collection">
+    <div class="medals__hd">
+      <div>
+        <span class="eyebrow">The collection</span>
+        <h2 class="h3" style="margin-top:var(--s3);">Over a century of <span class="serif">Medals</span></h2>
+      </div>
+      <div class="medals__arrows">
+        <button class="medals__btn" id="medalsPrev" aria-label="Previous medals">
+          <svg viewBox="0 0 16 16" fill="none" width="18" height="18" aria-hidden="true"><path d="M15 8H1M7 14L1 8L7 2" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <button class="medals__btn" id="medalsNext" aria-label="Next medals">
+          <svg viewBox="0 0 16 16" fill="none" width="18" height="18" aria-hidden="true"><path d="M1 8H15M9 2L15 8L9 14" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="medals__outer">
+      <div class="medals__track" id="medalsTrack"></div>
+    </div>
+  </section>
+  <script>
+  (function () {
+    var IMGS = ['medal-01','medal-02','medal-03','medal-04','medal-05','medal-06','medal-07',
+                'medal-08','medal-09','medal-10','medal-11','medal-12','medal-13','medal-14',
+                'medal-15','medal-16','medal-17','medal-18','medal-19','medal-20','medal-21'];
+    var COUNT = IMGS.length;
+    var track = document.getElementById('medalsTrack');
+    if (!track) return;
+
+    // Build triple set for infinite loop
+    var allImgs = IMGS.concat(IMGS).concat(IMGS);
+    allImgs.forEach(function (name) {
+      var slide = document.createElement('div');
+      slide.className = 'medals__slide';
+      var img = document.createElement('img');
+      img.src = 'images/medals/' + name + '.avif';
+      img.alt = 'Leith Victoria AAC medal';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      slide.appendChild(img);
+      track.appendChild(slide);
+    });
+
+    var idx = COUNT; // start at first real slide
+    var PEEK = 56;   // px of previous slide visible on left
+    var GAP = 16;
+
+    function slideWidth() {
+      var slide = track.children[0];
+      return slide ? slide.offsetWidth + GAP : 300;
+    }
+
+    function getX() {
+      return -(idx * slideWidth()) + PEEK;
+    }
+
+    function moveTo(animate) {
+      track.style.transition = animate ? 'transform .55s cubic-bezier(.25,.1,.25,1)' : 'none';
+      track.style.transform = 'translateX(' + getX() + 'px)';
+    }
+
+    track.addEventListener('transitionend', function () {
+      if (idx >= COUNT * 2) { idx -= COUNT; moveTo(false); }
+      else if (idx < COUNT) { idx += COUNT; moveTo(false); }
+    });
+
+    document.getElementById('medalsPrev').addEventListener('click', function () {
+      idx--; moveTo(true);
+    });
+    document.getElementById('medalsNext').addEventListener('click', function () {
+      idx++; moveTo(true);
+    });
+
+    // Drag / swipe
+    var dragX = 0, dragging = false, startTranslate = 0;
+    track.addEventListener('pointerdown', function (e) {
+      dragging = true;
+      dragX = e.clientX;
+      startTranslate = getX();
+      track.style.transition = 'none';
+      track.classList.add('is-dragging');
+      track.setPointerCapture(e.pointerId);
+    });
+    track.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      track.style.transform = 'translateX(' + (startTranslate + e.clientX - dragX) + 'px)';
+    });
+    function endDrag(e) {
+      if (!dragging) return;
+      dragging = false;
+      track.classList.remove('is-dragging');
+      var delta = e.clientX - dragX;
+      if (Math.abs(delta) > 40) { delta < 0 ? idx++ : idx--; }
+      moveTo(true);
+    }
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+
+    // Init after layout
+    requestAnimationFrame(function () { requestAnimationFrame(function () { moveTo(false); }); });
+    window.addEventListener('resize', function () { moveTo(false); });
+  })();
+  </script>
 
   <section class="mvisit" data-reveal aria-labelledby="visit-heading">
     <div class="mvisit__inner">
