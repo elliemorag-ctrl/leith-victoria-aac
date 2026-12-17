@@ -113,6 +113,7 @@
       <input type="hidden" name="subject" value="Training enquiry — Leith Victoria AAC">
       <input type="hidden" name="cc" value="aileen.f@live.com,douglas.lvaac@hotmail.co.uk">
       <input type="hidden" name="from_name" value="Leith Victoria AAC website">
+      <input type="hidden" name="replyto" id="form-replyto">
       <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
       <div class="form__row">
         <div class="field"><label for="fname">First name</label><input id="fname" name="First name" type="text" placeholder="John" autocomplete="given-name" required></div>
@@ -165,6 +166,7 @@
     btn.disabled = true;
     msg.textContent = 'Sending…';
     msg.className = 'form__msg';
+    document.getElementById('form-replyto').value = document.getElementById('email').value;
     var data = new FormData(form);
     fetch('https://api.web3forms.com/submit', {method:'POST', body: data})
       .then(function(r){ return r.json(); })
