@@ -5,7 +5,6 @@
    ============================================================ */
 
 @font-face{font-family:'Switzer';src:url('../fonts/WEB/fonts/Switzer-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block;}
-@font-face{font-family:'Redaction50';src:url('../fonts/woff2/Redaction50-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap;}
 
 :root{
   /* colour — monochrome on warm near-black */
@@ -25,7 +24,7 @@
   --fs-h2:clamp(2.4rem,6.4vw,88px);
   --fs-h3:clamp(2rem,4.6vw,64px);
   --fs-h4:clamp(1.5rem,3vw,40px);
-  --serif:'Redaction50',Georgia,'Times New Roman',serif;
+  --serif:'Switzer',sans-serif;
 }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -55,10 +54,10 @@ body::after{content:'';position:fixed;top:-150px;left:-150px;right:-150px;bottom
 .h2{font-size:var(--fs-h2);line-height:.88;letter-spacing:-.015em;}
 .h3{font-size:var(--fs-h3);line-height:.92;letter-spacing:-.015em;}
 .h4{font-size:var(--fs-h4);line-height:.98;letter-spacing:-.01em;}
-/* Redaction accent — inherits case from parent; optically nudged in display contexts */
-.serif{font-family:var(--serif);font-style:italic;font-weight:400;}
-.h1 .serif,.h2 .serif,.h3 .serif,.h4 .serif,.foot__brand .serif{display:inline-block;transform:translateY(.06em);}
-.h1 .serif{transform:translateY(.075em);}
+/* Italic accent — same face as body, italic weight for contrast */
+.serif{font-family:var(--serif);font-style:italic;font-weight:800;}
+.h1 .serif,.h2 .serif,.h3 .serif,.h4 .serif,.foot__brand .serif{display:inline-block;}
+.h1 .serif{}
 
 .eyebrow,.label{font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--grey-2);}
 .eyebrow{font-size:12px;display:inline-flex;align-items:center;gap:12px;}
